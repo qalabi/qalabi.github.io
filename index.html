@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قالبي — مجموعة مواقع | Qalabi Group</title>
+<meta name="description" content="مجموعة قالبي: سبعة مواقع عربية وعالمية — قوالب، فحص فواتير، وظائف، ترددات القنوات، منتدى كتب، دليل عيادات، وسكينة. كل موقع مستقل، وكلها بهوية واحدة، عربي وإنجليزي.">
+<link rel="canonical" href="https://qalabi.github.io/">
+<meta name="theme-color" content="#12141a">
+<meta property="og:title" content="قالبي — مجموعة مواقع | Qalabi Group">
+<meta property="og:description" content="سبعة مواقع مستقلة بهوية واحدة: قوالب، مدقّق الفواتير، الوظائف، الترددات، منتدى الكتب، دليل العيادات، سكينة.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:url" content="https://qalabi.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312141a'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23ff5a3c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fbf8f2; --card:#fff; --ink:#12141a; --ink2:#3b3f4a; --muted:#6b7280;
+  --line:#e6e0d4; --accent:#ff5a3c; --accent-dark:#c23d22; --soft:#fff0ec;
+  --r:18px; --shadow:0 1px 2px rgba(18,20,26,.05),0 8px 24px rgba(18,20,26,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.75;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.top{border-bottom:1px solid var(--line);background:rgba(251,248,242,.9);position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(8px)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.3px}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.brand small{display:block;font-weight:600;font-size:11.5px;color:var(--muted);letter-spacing:.4px}
+nav.top-nav{display:flex;gap:16px;font-size:14.5px;color:var(--ink2);flex-wrap:wrap}
+nav.top-nav a:hover{color:var(--accent-dark)}
+.hero{padding:54px 0 26px}
+.hero .kicker{display:inline-block;background:var(--soft);color:var(--accent-dark);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.25;margin:14px 0 10px;letter-spacing:-1px}
+h1 .en{display:block;font-size:clamp(15px,2.2vw,19px);font-weight:600;color:var(--muted);letter-spacing:0;margin-top:8px;direction:ltr;text-align:start}
+.hero p.lede{font-size:clamp(15.5px,2.2vw,18px);color:var(--ink2);max-width:64ch;margin:0}
+.hero .en-line{color:var(--muted);font-size:14.5px;direction:ltr;text-align:start;margin-top:6px}
+section{padding:8px 0 10px}
+h2{font-size:clamp(20px,3vw,26px);margin:26px 0 4px;letter-spacing:-.4px}
+.sub{color:var(--muted);margin:0 0 20px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:18px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;transition:transform .16s ease,border-color .16s ease}
+.card:hover{transform:translateY(-2px);border-color:#d9d0bd}
+.card .kind{font-size:12px;font-weight:700;color:var(--accent-dark);background:var(--soft);align-self:flex-start;border-radius:999px;padding:3px 11px}
+.card h3{margin:2px 0 0;font-size:19px;letter-spacing:-.3px}
+.card h3 span{display:block;font-size:13px;font-weight:600;color:var(--muted);direction:ltr;text-align:start;letter-spacing:0}
+.card p{margin:0;color:var(--ink2);font-size:14.8px}
+.card .go{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;color:var(--accent-dark)}
+.card .go::after{content:" ←";}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:18px 0 6px}
+.row{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.row b{display:block;font-size:15.5px;margin-bottom:3px}
+.row span{color:var(--muted);font-size:14px}
+.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:22px 0 8px;font-size:14.5px;color:var(--ink2)}
+.note b{color:var(--ink)}
+footer.dev{border-top:1px solid var(--line);margin-top:26px;padding:20px 0 40px;color:var(--muted);font-size:13.5px}
+footer.dev a{color:var(--ink2);border-bottom:1px solid #d9d0bd}
+@media(max-width:560px){.hero{padding:36px 0 18px}.grid{gap:12px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot" aria-hidden="true"></span><div>قالبي<small>QALABI GROUP</small></div></div>
+    <nav class="top-nav" aria-label="روابط">
+      <a href="#sites">المواقع</a>
+      <a href="#how">كيف تعمل المجموعة</a>
+      <a href="#about">عن المجموعة</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker">مجموعة واحدة · سبعة مواقع</span>
+    <h1>سبعة مواقع، كل واحد بيشتغل لوحده<span class="en">One group. Seven independent products.</span></h1>
+    <p class="lede">قالبي مجموعة مواقع عربية وعالمية: أدوات ومراجع ومنصات، كل موقع له وظيفته الخاصة، وكلها بنفس الهوية وبالعربي والإنجليزي من البداية. تقدر تدخل أي موقع لوحده من غير حساب، وتتنقل بينهم من أي صفحة.</p>
+    <p class="en-line">Qalabi Group — Arabic-first tools, references and communities. Each site stands on its own; one identity connects them.</p>
+  </div>
+
+  <section id="sites">
+    <h2>المواقع</h2>
+    <p class="sub">سبعة منتجات مستقلة، كل واحد له جمهوره ووظيفته.</p>
+    <div class="grid">
+      <a class="card" href="https://qalabi.github.io/qalabi/">
+        <span class="kind">منتجات رقمية</span>
+        <h3>قالبي — قوالب وموارد<span>Qalabi — Templates</span></h3>
+        <p>قوالب مواقع جاهزة وحزم موارد لأصحاب المشاريع الصغيرة، بديمو حي لكل قالب، والطلب من الفورم.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+      <a class="card" href="https://qalabi.github.io/invoice-check/">
+        <span class="kind">أداة محاسبية</span>
+        <h3>مدقّق — فحص الفواتير<span>Modaqeq — Invoice checker</span></h3>
+        <p>فحص فواتير إلكترونية قبل الإرسال: تسع فحوص على ملفاتك، ومراجعة، وتصدير. الملفات بتتفحص على جهازك.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+      <a class="card" href="https://qalabi.github.io/jobs-site/">
+        <span class="kind">منصة جمهور</span>
+        <h3>الوظائف — من كل العالم<span>Jobs</span></h3>
+        <p>إعلانات وظائف من مصادر مفتوحة، بفلترة بالدولة، وبحث بالكلمة. تتحدث من المصادر نفسها.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+      <a class="card" href="https://qalabi.github.io/channel-frequencies/">
+        <span class="kind">مرجع بيانات</span>
+        <h3>الترددات — القنوات الفضائية<span>Frequencies</span></h3>
+        <p>ترددات القنوات على نايل سات وبدر وهوتبيرد وتركسات ويوتلسات: التردد والاستقطاب ومعدل الترميز، بصفحة لكل قمر.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+      <a class="card" href="https://qalabi.github.io/books-forum/">
+        <span class="kind">مجتمع</span>
+        <h3>منتدى الكتب<span>Books Forum</span></h3>
+        <p>مجتمع قراءة عربي: مكتبة، منشورات، ونقاشات حول الكتب، وقسم لنشر كتابك.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+      <a class="card" href="https://qalabi.github.io/clinic-directory-world/">
+        <span class="kind">دليل</span>
+        <h3>دليل العيادات<span>Clinic Directory</span></h3>
+        <p>دليل مستشفيات وعيادات حول العالم، بروابط المصادر الرسمية، وبالعربي والإنجليزي.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+      <a class="card" href="https://qalabi.github.io/sakina/">
+        <span class="kind">متجر</span>
+        <h3>سكينة<span>Sakina</span></h3>
+        <p>هدايا ومنتجات للمنزل بهوية هادئة، بتصميم عربي وإنجليزي واضح على الموبايل.</p>
+        <span class="go">افتح الموقع</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>كيف تعمل المجموعة</h2>
+    <p class="sub">الفكرة إن كل موقع يكمل التاني من غير ما يفقد استقلاله.</p>
+    <div class="rows">
+      <div class="row"><b>هوية واحدة</b><span>نفس الاسم واللون والخط في كل صفحة، فالمستخدم يعرف إنه في نفس المجموعة.</span></div>
+      <div class="row"><b>كل موقع مستقل</b><span>كل موقع له وظيفته وجمهوره وصفحته، ويشتغل لوحده من غير ما تعمل حساب.</span></div>
+      <div class="row"><b>عربي وإنجليزي</b><span>كل موقع بيتكلم لغتين من أول يوم، والواجهة العربية هي الأساس.</span></div>
+      <div class="row"><b>تنقل بين المواقع</b><span>فوتر واحد في كل صفحة بيوديك لأي موقع تاني في المجموعة.</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>عن المجموعة</h2>
+    <div class="note">
+      <p style="margin:0 0 10px"><b>قالبي</b> مجموعة مواقع بتتبني واحدة واحدة. كل موقع بيتنشر لما يبقى شغال فعلًا، والصفحات اللي هنا بتوصلك للموجود النهارده بس.</p>
+      <p style="margin:0">المواقع مش بتطلب منك حساب عشان تشوف المحتوى، ومفيش أي دفع على صفحات المجموعة نفسها. لو موقع فيه شراء، بيبقى على صفحة الموقع نفسه وبشفافية.</p>
+    </div>
+    <p class="sub" style="margin-top:16px">تحت التطوير دلوقتي: <a href="https://qalabi.github.io/store/" style="border-bottom:1px solid #d9d0bd">متجر نيش</a> · <a href="https://qalabi.github.io/capontra-site/" style="border-bottom:1px solid #d9d0bd">كابونترا (عرض)</a></p>
+  </section>
+
+  <footer class="dev">
+    <span>قالبي — مجموعة مواقع · <span dir="ltr">qalabi.github.io</span></span>
+  </footer>
+</main>
+</body>
+</html>
