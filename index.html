@@ -6,7 +6,7 @@
 <title>قالبي — مجموعة مواقع | Qalabi Group</title>
 <meta name="description" content="مجموعة قالبي: سبعة مواقع عربية وعالمية — قوالب، فحص فواتير، وظائف، ترددات القنوات، منتدى كتب، دليل عيادات، وسكينة. كل موقع مستقل، وكلها بهوية واحدة، عربي وإنجليزي.">
 <link rel="canonical" href="https://qalabi.github.io/">
-<meta name="theme-color" content="#f5f8fc">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="قالبي — مجموعة مواقع | Qalabi Group">
 <meta property="og:description" content="سبعة مواقع مستقلة بهوية واحدة: قوالب، مدقّق الفواتير، الوظائف، الترددات، منتدى الكتب، دليل العيادات، سكينة.">
 <meta property="og:type" content="website">
@@ -15,9 +15,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312141a'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%233478c8'/%3E%3C/svg%3E">
 <style>
 :root{
-  --bg:#f5f8fc; --card:#fff; --ink:#17263b; --ink2:#52647a; --muted:#7d8b9b;
-  --line:#e3eaf2; --accent:#3478c8; --accent-dark:#205fa9; --soft:#eaf3ff;
-  --r:22px; --shadow:0 8px 28px rgba(29,63,104,.07);
+  --bg:#ffffff; --card:#f4f6f8; --ink:#1a1d21; --ink2:#5b6470; --muted:#5b6470;
+  --line:#dde2e8; --accent:#0b6b4d; --accent-dark:#0b6b4d; --soft:#e7f3ee;
+  --r:22px; --shadow:0 8px 28px rgba(26,29,33,.07);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -50,12 +50,12 @@ nav.top-nav a:hover{color:var(--accent-dark)}
   overflow:hidden;
   margin:0 0 34px;
   background:
-    linear-gradient(120deg,rgba(20,61,112,.12),rgba(52,120,200,.08)),
-    url("hero.png") center/cover no-repeat;
-  box-shadow:0 16px 42px rgba(29,63,104,.12);
+    linear-gradient(120deg,rgba(26,29,33,.12),rgba(11,107,77,.08)),
+    url("hero.jpg") center/cover no-repeat;
+  box-shadow:0 16px 42px rgba(26,29,33,.12);
 }
 .hero .kicker{
-  display:inline-block;background:#eaf3ff;color:#205fa9;
+  display:inline-block;background:#e7f3ee;color:#0b6b4d;
   border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;
 }
 h1{
@@ -85,7 +85,7 @@ h1 .en{
   width:100%;min-height:58px;padding:12px 52px 12px 22px;
   border:1px solid var(--line);border-radius:999px;background:#fff;
   font-size:17px;font-family:inherit;color:var(--ink);
-  box-shadow:0 12px 34px rgba(29,63,104,.10);
+  box-shadow:0 12px 34px rgba(26,29,33,.10);
 }
 .search-hero input:focus{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
 .search-hero input::placeholder{color:var(--muted)}
@@ -109,8 +109,8 @@ h2{font-size:clamp(20px,3vw,26px);margin:26px 0 4px;letter-spacing:-.4px}
 }
 .card:hover{
   transform:translateY(-4px);
-  border-color:#c8dcf3;
-  box-shadow:0 14px 34px rgba(29,63,104,.11);
+  border-color:#cfe5db;
+  box-shadow:0 14px 34px rgba(26,29,33,.11);
 }
 .card .kind{
   font-size:12px;font-weight:700;color:var(--accent-dark);
@@ -150,7 +150,7 @@ footer.dev{
   border-top:1px solid var(--line);margin-top:26px;
   padding:20px 0 40px;color:var(--muted);font-size:13.5px;
 }
-footer.dev a{color:var(--ink2);border-bottom:1px solid #d9e3ef}
+footer.dev a{color:var(--ink2);border-bottom:1px solid #dde2e8}
 @media(max-width:560px){
   .hero{padding:22px 0 18px;text-align:start}
   .hero-visual{height:210px;border-radius:20px;margin-bottom:24px}
@@ -161,6 +161,23 @@ footer.dev a{color:var(--ink2);border-bottom:1px solid #d9e3ef}
   header.top .wrap{padding-top:8px;padding-bottom:8px}
   nav.top-nav{gap:12px;font-size:13px}
 }
+
+/* Flat design system: white / #f4f6f8 cards / 1px #dde2e8 borders / 10px radius / single green accent; dark via prefers-color-scheme */
+body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
+button,input,select,textarea{font-family:inherit}
+h1{font-size:clamp(1.3rem,2.6vw,1.6rem)!important;line-height:1.4!important;letter-spacing:0!important}
+h2{letter-spacing:0}
+.card,.kpi,.callout,.note,.panel,.sidecard,.alert-card,.elig,.rail,.sheet{border-radius:10px!important;box-shadow:none!important}
+.card:hover,.card:focus-within{transform:none!important;box-shadow:none!important}
+input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min-height:42px;padding:8px 12px}
+.chip,.tab,#tabs button,.btn.chip,.t button{border-radius:999px}
+[hidden]{display:none!important}
+.hero-visual-x{display:block;height:clamp(150px,22vw,260px);border-radius:10px;border:1px solid var(--line,#dde2e8);background:url("restyle-hero.jpg") center/cover no-repeat;box-shadow:none;margin:0 0 22px}
+@media(max-width:600px){.hero-visual-x{height:150px}}
+:root{--r:10px;--shadow:none}
+.hero-visual{height:clamp(150px,22vw,260px)!important;border-radius:10px!important;border:1px solid var(--line);box-shadow:none!important}
+.hero h1,.hero .title{font-size:clamp(1.4rem,3vw,1.8rem)!important}
+@media(prefers-color-scheme:dark){html{background:#fff;filter:invert(.92) hue-rotate(180deg)}html img,html video,html canvas,html picture,html iframe{filter:invert(1) hue-rotate(180deg)}}
 </style>
 </head>
 <body>
@@ -255,7 +272,7 @@ footer.dev a{color:var(--ink2);border-bottom:1px solid #d9e3ef}
       <p style="margin:0 0 10px"><b>قالبي</b> مجموعة مواقع بتتبني واحدة واحدة. كل موقع بيتنشر لما يبقى شغال فعلًا، والصفحات اللي هنا بتوصلك للموجود النهارده بس.</p>
       <p style="margin:0">المواقع مش بتطلب منك حساب عشان تشوف المحتوى، ومفيش أي دفع على صفحات المجموعة نفسها. لو موقع فيه شراء، بيبقى على صفحة الموقع نفسه وبشفافية.</p>
     </div>
-    <p class="sub" style="margin-top:16px">تحت التطوير دلوقتي: <a href="https://qalabi.github.io/store/" style="border-bottom:1px solid #d9e3ef">متجر نيش</a> · <a href="https://qalabi.github.io/capontra-site/" style="border-bottom:1px solid #d9e3ef">كابونترا (عرض)</a></p>
+    <p class="sub" style="margin-top:16px">تحت التطوير دلوقتي: <a href="https://qalabi.github.io/store/" style="border-bottom:1px solid #dde2e8">متجر نيش</a> · <a href="https://qalabi.github.io/capontra-site/" style="border-bottom:1px solid #dde2e8">كابونترا (عرض)</a></p>
   </section>
 
   <footer class="dev">
