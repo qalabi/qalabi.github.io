@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل المواقع وروابطها — دليل للمطوّر | مسار</title>
+<meta name="description" content="قائمة بكل مواقع مجموعة مسار: الاسم، الرابط الحي، رابط المستودع، وصف الموقع، وأين تعيش بياناته المتغيرة.">
+<link rel="canonical" href="https://qalabi.github.io/sites/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="كل المواقع وروابطها — دليل للمطوّر | مسار">
+<meta property="og:description" content="11 موقعاً: الاسم، الرابط الحي، رابط المستودع، وأين تعيش البيانات المتغيرة.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:url" content="https://qalabi.github.io/sites/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312141a'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%233478c8'/%3E%3C/svg%3E">
+<style>
+
+:root{
+  --bg:#ffffff; --card:#f4f6f8; --ink:#1a1d21; --ink2:#5b6470; --muted:#5b6470;
+  --line:#dde2e8; --accent:#0b6b4d; --accent-dark:#0b6b4d; --soft:#e7f3ee;
+  --r:22px; --shadow:0 8px 28px rgba(26,29,33,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+  line-height:1.75;-webkit-text-size-adjust:100%;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.top{
+  border-bottom:1px solid var(--line);
+  background:rgba(255,255,255,.92);
+  position:sticky;top:0;z-index:10;
+  backdrop-filter:saturate(1.4) blur(8px);
+}
+header.top .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:14px;min-height:68px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.3px}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.brand small{display:block;font-weight:600;font-size:11.5px;color:var(--muted);letter-spacing:.4px}
+nav.top-nav{display:flex;gap:16px;font-size:14.5px;color:var(--ink2);flex-wrap:wrap}
+nav.top-nav a:hover{color:var(--accent-dark)}
+.hero{padding:28px 0 34px;text-align:center}
+.hero-visual{
+  height:clamp(210px,34vw,390px);
+  border-radius:28px;
+  overflow:hidden;
+  margin:0 0 34px;
+  background:
+    linear-gradient(120deg,rgba(26,29,33,.12),rgba(11,107,77,.08)),
+    url("hero.jpg") center/cover no-repeat;
+  box-shadow:0 16px 42px rgba(26,29,33,.12);
+}
+.hero .kicker{
+  display:inline-block;background:#e7f3ee;color:#0b6b4d;
+  border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;
+}
+h1{
+  font-size:clamp(30px,5vw,46px);
+  line-height:1.25;margin:18px auto 12px;
+  letter-spacing:-1px;max-width:900px;
+}
+h1 .en{
+  display:block;font-size:clamp(15px,2.2vw,19px);
+  font-weight:600;color:var(--muted);letter-spacing:0;
+  margin-top:8px;direction:ltr;text-align:center;
+}
+.hero p.lede{
+  font-size:clamp(15.5px,2.2vw,18px);
+  color:var(--ink2);max-width:64ch;margin:0 auto;
+}
+.hero .en-line{
+  color:var(--muted);font-size:14.5px;
+  direction:ltr;text-align:center;margin:10px auto 0;
+}
+.search-hero{max-width:620px;margin:26px auto 0;position:relative}
+.search-hero svg{
+  position:absolute;inset-inline-start:20px;top:50%;transform:translateY(-50%);
+  width:20px;height:20px;color:var(--muted);pointer-events:none;
+}
+.search-hero input{
+  width:100%;min-height:58px;padding:12px 52px 12px 22px;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:17px;font-family:inherit;color:var(--ink);
+  box-shadow:0 12px 34px rgba(26,29,33,.10);
+}
+.search-hero input:focus{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+.search-hero input::placeholder{color:var(--muted)}
+.card[hidden]{display:none}
+.empty{display:none;color:var(--muted);font-size:15px;padding:18px 4px;text-align:center}
+.empty.show{display:block}
+section{padding:8px 0 10px}
+h2{font-size:clamp(20px,3vw,26px);margin:26px 0 4px;letter-spacing:-.4px}
+.sub{color:var(--muted);margin:0 0 20px;font-size:15px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:16px;margin:18px 0 10px;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:23px;
+  box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:8px;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{
+  transform:translateY(-4px);
+  border-color:#cfe5db;
+  box-shadow:0 14px 34px rgba(26,29,33,.11);
+}
+.card .kind{
+  font-size:12px;font-weight:700;color:var(--accent-dark);
+  background:var(--soft);align-self:flex-start;
+  border-radius:999px;padding:3px 11px;
+}
+.card h3{margin:2px 0 0;font-size:19px;letter-spacing:-.3px}
+.card h3 span{
+  display:block;font-size:13px;font-weight:600;
+  color:var(--muted);direction:ltr;text-align:start;letter-spacing:0;
+}
+.card p{margin:0;color:var(--ink2);font-size:14.8px}
+.card .go{
+  margin-top:auto;padding-top:12px;
+  font-weight:700;font-size:14px;color:var(--accent-dark);
+}
+.card .go::after{content:" ←"}
+.rows{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:14px;margin:18px 0 6px;
+}
+.row{
+  background:#fff;border:1px solid var(--line);
+  border-radius:20px;padding:18px;
+  box-shadow:var(--shadow);
+}
+.row b{display:block;font-size:15.5px;margin-bottom:3px}
+.row span{color:var(--muted);font-size:14px}
+.note{
+  background:#fff;border:1px solid var(--line);
+  border-radius:20px;padding:18px;margin:22px 0 8px;
+  font-size:14.5px;color:var(--ink2);
+  box-shadow:var(--shadow);
+}
+.note b{color:var(--ink)}
+footer.dev{
+  border-top:1px solid var(--line);margin-top:26px;
+  padding:20px 0 40px;color:var(--muted);font-size:13.5px;
+}
+footer.dev a{color:var(--ink2);border-bottom:1px solid #dde2e8}
+@media(max-width:560px){
+  .hero{padding:22px 0 18px;text-align:start}
+  .hero-visual{height:210px;border-radius:20px;margin-bottom:24px}
+  .hero h1{margin-inline:0}
+  .hero p.lede,.hero .en-line{margin-inline:0}
+  .hero .en-line{text-align:start}
+  .grid{gap:12px}
+  header.top .wrap{padding-top:8px;padding-bottom:8px}
+  nav.top-nav{gap:12px;font-size:13px}
+}
+
+/* Flat design system: white / #f4f6f8 cards / 1px #dde2e8 borders / 10px radius / single green accent; dark via prefers-color-scheme */
+body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
+button,input,select,textarea{font-family:inherit}
+h1{font-size:clamp(1.3rem,2.6vw,1.6rem)!important;line-height:1.4!important;letter-spacing:0!important}
+h2{letter-spacing:0}
+.card,.kpi,.callout,.note,.panel,.sidecard,.alert-card,.elig,.rail,.sheet{border-radius:10px!important;box-shadow:none!important}
+.card:hover,.card:focus-within{transform:none!important;box-shadow:none!important}
+input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min-height:42px;padding:8px 12px}
+.chip,.tab,#tabs button,.btn.chip,.t button{border-radius:999px}
+[hidden]{display:none!important}
+.hero-visual-x{display:block;height:clamp(150px,22vw,260px);border-radius:10px;border:1px solid var(--line,#dde2e8);background:url("restyle-hero.jpg") center/cover no-repeat;box-shadow:none;margin:0 0 22px}
+@media(max-width:600px){.hero-visual-x{height:150px}}
+:root{--r:10px;--shadow:none}
+.hero-visual{height:clamp(150px,22vw,260px)!important;border-radius:10px!important;border:1px solid var(--line);box-shadow:none!important}
+.hero h1,.hero .title{font-size:clamp(1.4rem,3vw,1.8rem)!important}
+@media(prefers-color-scheme:dark){html{background:#fff;filter:invert(.92) hue-rotate(180deg)}html img,html video,html canvas,html picture,html iframe{filter:invert(1) hue-rotate(180deg)}}
+
+
+/* developer index additions */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.toc a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13.5px;color:var(--ink2)}
+.toc a:hover{border-color:#cfe5db;color:var(--accent-dark)}
+.devlist{display:grid;gap:14px;margin:18px 0 8px}
+.site{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.site h3{margin:0 0 4px;font-size:19px;letter-spacing:-.3px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.site h3 span{font-size:13px;font-weight:600;color:var(--muted);direction:ltr;letter-spacing:0}
+.site p{margin:0;color:var(--ink2);font-size:14.8px}
+.site p b{color:var(--ink)}
+.urls{display:grid;gap:7px;margin-top:12px;padding-top:11px;border-top:1px solid var(--line)}
+.urls div{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:baseline}
+.urls b{font-size:12.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.urls a{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;direction:ltr;text-align:left;color:var(--accent-dark);border-bottom:1px solid #cfe5db;overflow-wrap:anywhere}
+.urls a:hover{color:#084d37}
+.flag{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12px;color:var(--ink2);margin-inline-start:6px}
+@media(max-width:560px){.urls div{grid-template-columns:1fr;gap:2px}.site{padding:16px}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot" aria-hidden="true"></span><div>مسار<small>MASAR GROUP</small></div></div>
+    <nav class="top-nav" aria-label="روابط">
+      <a href="https://qalabi.github.io/">البوابة</a>
+      <a href="#sites">المواقع</a>
+      <a href="https://qalabi.github.io/updates-sites.html">دليل المواقع</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero" style="padding-bottom:10px">
+    <span class="kicker">11 موقعاً · دليل للمطوّر</span>
+    <h1>كل المواقع وروابطها<span class="en">Every site, its live URL and its repo</span></h1>
+    <p class="lede">دي مواقع ثابتة على GitHub Pages: مفيش سيرفر خاص بينا ولا قاعدة بيانات خاصة بينا. معناها إن أي تعديل بيتعمل بملف في المستودع، وأول ما تعمل push على فرع main الموقع بيتحدث لوحده في دقيقة أو اتنين، ومفيش لوحة تحكم ولا تسجيل دخول لإدارة المحتوى؛ الحاجات الوحيدة اللي بتتحرك لوحدها هي بيانات الوظائف (بتتبني كل يوم)، وحسابات مستخدمي الوظائف في Supabase، وتعليقات منتدى الكتب في Firestore.</p>
+  </div>
+
+  <div class="toc" aria-label="روابط سريعة">
+      <a href="#qalabi">قالبي</a>
+      <a href="#modaqeq">مدقّق</a>
+      <a href="#capontra">كابونترا</a>
+      <a href="#clinic">دليل المستشفيات والعيادات</a>
+      <a href="#jobs">وظائف</a>
+      <a href="#store">نيش</a>
+      <a href="#soor">سُور</a>
+      <a href="#freq">ترددات القنوات</a>
+      <a href="#sakina">سكينة</a>
+      <a href="#books">منتدى الكتب</a>
+      <a href="#portal">مسار — البوابة</a>
+  </div>
+
+  <section id="sites">
+    <div class="devlist">
+    <article class="site" id="qalabi">
+      <h3>قالبي<span>Qalabi</span></h3>
+      <p>قوالب مواقع جاهزة وحزم موارد لأصحاب المشاريع الصغيرة، بديمو حي لكل قالب، والطلب من فورم.</p>
+      <p><b>البيانات المتغيرة:</b> ملفات كل قالب في مجلد <code>t/</code> (مجلد لكل قالب)، والكتالوج في <code>index.html</code>. مفيش بناء ولا قاعدة بيانات، ونماذج الطلب بترسل على Web3Forms.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/qalabi/" rel="noopener">https://qalabi.github.io/qalabi/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/qalabi" rel="noopener">https://github.com/qalabi/qalabi</a></div>
+      </div>
+    </article>
+    <article class="site" id="modaqeq">
+      <h3>مدقّق<span>Modaqeq</span></h3>
+      <p>فحص فواتير إلكترونية قبل الإرسال: تسع فحوص على الملف، ومراجعة، وتصدير. الفحص كله على جهاز الزائر.</p>
+      <p><b>البيانات المتغيرة:</b> الكود كله في <code>index.html</code> (حوالي 517 كيلوبايت) ومعه <code>xlsx.full.min.js</code>. الملفات اللي بتتفحص مش بتترفع ومش بتتخزن.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/" rel="noopener">https://qalabi.github.io/invoice-check/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/invoice-check" rel="noopener">https://github.com/qalabi/invoice-check</a></div>
+      </div>
+    </article>
+    <article class="site" id="capontra">
+      <h3>كابونترا<span>Capontra</span></h3>
+      <p>عرض تجريبي لموقع شركة: واجهة، بيانات تجريبية، وتنقل بالهاش. الدفع وKYC مكانهم محجوز مش شغال.</p>
+      <p><b>البيانات المتغيرة:</b> البيانات التجريبية في <code>data.js</code>، وحالة التطبيق في <code>localStorage</code>. مفيش قاعدة بيانات ولا سيرفر.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/capontra-site/" rel="noopener">https://qalabi.github.io/capontra-site/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/capontra-site" rel="noopener">https://github.com/qalabi/capontra-site</a></div>
+      </div>
+    </article>
+    <article class="site" id="clinic">
+      <h3>دليل المستشفيات والعيادات<span>Clinic Directory</span></h3>
+      <p>دليل مستشفيات وعيادات حول العالم، لكل دولة صفحة، وكل معلومة بمصدرها وتاريخ مراجعتها.</p>
+      <p><b>البيانات المتغيرة:</b> بيانات كل دولة في مجلد <code>data/</code> (199 ملف JSON من Wikidata بترخيص CC0)، ومعها صفحة لكل دولة زي <code>c-eg.html</code>. سكربتات التوليد مش في المستودع، في أرشيف <code>qalabi-projects</code> الخاص.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/clinic-directory-world/" rel="noopener">https://qalabi.github.io/clinic-directory-world/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/clinic-directory-world" rel="noopener">https://github.com/qalabi/clinic-directory-world</a></div>
+      </div>
+    </article>
+    <article class="site" id="jobs">
+      <h3>وظائف<span>Jobs</span></h3>
+      <p>إعلانات وظائف من مصادر مفتوحة، بفلترة بالدولة وبحث بالكلمة، ومعاها أدوات مجانية للباحث عن شغل.</p>
+      <p><b>البيانات المتغيرة:</b> <code>data.json</code> بيتبنى كل يوم 01:00 UTC من <code>.github/workflows/refresh.yml</code> اللي بيشغل <code>scripts/refresh.mjs</code>. حسابات المستخدمين والسير الذاتية في Supabase، وجداولها وقواعد RLS في لوحة Supabase مش في المستودع.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/jobs-site/" rel="noopener">https://qalabi.github.io/jobs-site/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/jobs-site" rel="noopener">https://github.com/qalabi/jobs-site</a></div>
+      </div>
+    </article>
+    <article class="site" id="store">
+      <h3>نيش<span>Store</span></h3>
+      <p>صفحة منتج واحدة: هودي أوفر سايز مطبوع، بطلب من فورم. صفحة واحدة تعمل كتطبيق على الموبايل.</p>
+      <p><b>البيانات المتغيرة:</b> كل حاجة في <code>index.html</code>، وإعدادات السعر والشحن في كائن <code>CFG</code> فوق السكربت. الصور في <code>images/</code>، والطلبات بتروح على Web3Forms، والدفع عند الاستلام مطفأ.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/store/" rel="noopener">https://qalabi.github.io/store/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/store" rel="noopener">https://github.com/qalabi/store</a></div>
+      </div>
+    </article>
+    <article class="site" id="soor">
+      <h3>سُور<span>Soor</span></h3>
+      <p>نظام حماية واحد مبني من أدوات حرة مفتوحة المصدر: اختار اللي بتحميه وتطلع لك حزمة بخطة نشر وخط أساس ودليل حادث.</p>
+      <p><b>البيانات المتغيرة:</b> <code>data/system.json</code> و<code>data/tools.json</code> و<code>data/countries.json</code> ومعاهم <code>data.js</code> و<code>bdata.js</code>. مفيش طلبات خارجية ولا مفاتيح.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/hisn/" rel="noopener">https://qalabi.github.io/hisn/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/hisn" rel="noopener">https://github.com/qalabi/hisn</a></div>
+      </div>
+    </article>
+    <article class="site" id="freq">
+      <h3>ترددات القنوات<span>Frequencies</span></h3>
+      <p>ترددات القنوات على نايل سات وبدر وهوتبيرد وغيرها: التردد والاستقطاب ومعدل الترميز، بصفحة لكل قمر.</p>
+      <p><b>البيانات المتغيرة:</b> <code>data.json</code> هو المصدر، و<code>build.py</code> بيولّد حوالي 220 صفحة منه (الأقمار والقنوات والتنبيهات والتغييرات والـsitemap). سكربت السحب <code>scrape.js</code> مش في المستودع.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/channel-frequencies/" rel="noopener">https://qalabi.github.io/channel-frequencies/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/channel-frequencies" rel="noopener">https://github.com/qalabi/channel-frequencies</a></div>
+      </div>
+    </article>
+    <article class="site" id="sakina">
+      <h3>سكينة<span>Sakina</span></h3>
+      <p>واجهة متجر عربي للتجربة: مبدّل تصميم ومعاينة للمنتجات. الطلب مش مفتوح والأسعار توضيحية.</p>
+      <p><b>البيانات المتغيرة:</b> المنتجات في <code>js/data.js</code> و<code>js/app.js</code> بيبني الواجهة، والصور SVG في <code>images/</code>. مفيش دفع ولا قاعدة بيانات.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/sakina/" rel="noopener">https://qalabi.github.io/sakina/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/sakina" rel="noopener">https://github.com/qalabi/sakina</a></div>
+      </div>
+    </article>
+    <article class="site" id="books">
+      <h3>منتدى الكتب<span>Books Forum</span></h3>
+      <p>مجتمع قراءة عربي: مكتبة، منشورات ونقاشات حول الكتب، وقسم لنشر كتاب.</p>
+      <p><b>البيانات المتغيرة:</b> Firestore مشروع <code>booksforumquotes</code> بمجموعتين <code>quotes</code> و<code>submissions</code>، والصفحة بتكلمه REST. قواعد الأمان في لوحة Firebase مش في المستودع.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/books-forum/" rel="noopener">https://qalabi.github.io/books-forum/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/books-forum" rel="noopener">https://github.com/qalabi/books-forum</a></div>
+      </div>
+    </article>
+    <article class="site" id="portal">
+      <h3>مسار — البوابة<span>Masar Group</span></h3>
+      <p>الصفحة الرئيسية للمجموعة وصفحة التحديثات ودليل المواقع.</p>
+      <p><b>البيانات المتغيرة:</b> <code>index.html</code> و<code>qg-footer.js</code> وملفات <code>upd*</code> و<code>updates-sites.html</code>، كلها ملفات ثابتة في المستودع.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/" rel="noopener">https://qalabi.github.io/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/qalabi.github.io" rel="noopener">https://github.com/qalabi/qalabi.github.io</a></div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <div class="note">
+    <b>قبل ما تعتمد على القائمة:</b> كل رابط فوق اتفتح واتأكدنا إنه بيرجع 200 يوم 5 ديسمبر 2026. المستودعات كلها عامة على GitHub تحت الحساب <span dir="ltr">qalabi</span>، والنشر من فرع <span dir="ltr">main</span> من جذر المستودع. الأرشيف الخاص <code>qalabi-projects</code> فيه المصادر الأصلية وسكربتات التوليد، وهو مش منشور ومش جزء من أي رابط هنا.
+  </div>
+</main>
+
+<footer class="dev">
+  <div class="wrap">
+    <span>مسار — مجموعة مواقع · <span dir="ltr">qalabi.github.io</span> · آخر تحديث 5 ديسمبر 2026</span>
+  </div>
+</footer>
+</body>
+</html>
