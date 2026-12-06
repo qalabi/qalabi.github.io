@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://qalabi.github.io/</loc><lastmod>2026-12-03</lastmod></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap><loc>https://qalabi.github.io/sitemap-portal.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/invoice-check/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/jobs-site/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/qalabi/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/clinic-directory-world/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/books-forum/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/sakina/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/channel-frequencies/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/store/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/hisn/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/savings-yield/sitemap.xml</loc></sitemap>
+<sitemap><loc>https://qalabi.github.io/thanaweya-score/sitemap.xml</loc></sitemap>
+</sitemapindex>
