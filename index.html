@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-en-title="Masar — one company, with independent products under it" data-en-desc="Masar is one company with independent products: Madar, one management system; clinics; jobs; Sur for security; Mudaqqiq for checking invoices; and Taraddud for satellite channel frequencies. Arabic first, and every site opens with no account.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,16 @@
 <meta name="description" content="مسار شركة واحدة، تحتها منتجات مستقلة: مدار نظام الإدارة، العيادات، الوظائف، سور للحماية، مدقق لفحص الفواتير، و«تردد» لترددات القنوات. عربي أولًا، وكل موقع يفتح من غير حساب.">
 <link rel="canonical" href="https://qalabi.github.io/">
 <meta name="theme-color" content="#ffffff">
+<link rel="alternate" hreflang="ar" href="https://qalabi.github.io/">
+<link rel="alternate" hreflang="en" href="https://qalabi.github.io/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://qalabi.github.io/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://qalabi.github.io/og-portal.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مسار — شركة واحدة، تحتها منتجات مستقلة">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="مسار — شركة ومنتجاتها">
 <meta property="og:description" content="مسار شركة واحدة، تحتها منتجات مستقلة. أولها مدار: نظام إدارة واحد للمدارس والعيادات والجهات الحكومية والشركات.">
 <meta property="og:type" content="website">
@@ -129,6 +139,18 @@ footer.dev nav a:hover{color:var(--accent)}
 .bottombar .lang{padding:3px}
 .bottombar .lang button{min-height:38px;padding:7px 16px;font-size:13.5px}
 
+/* search + a11y */
+.searchwrap{margin:14px 0 0}
+.searchwrap input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:11px 14px;font:inherit;font-size:15px;color:var(--ink);-webkit-appearance:none;appearance:none}
+.searchwrap input::placeholder{color:#8a95a1}
+.searchwrap input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--soft)}
+.empty{display:none;margin:16px 0 0;color:var(--ink2);font-size:14.5px;line-height:1.8}
+.empty.on{display:block}
+.grid[hidden],.group h3[hidden],.card[hidden]{display:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:10px}
+.skip{position:absolute;inset-inline-start:-9999px;top:0}
+.skip:focus{inset-inline-start:12px;top:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;z-index:60;font-weight:600}
+
 /* wider screens */
 @media(min-width:560px){
   .grid{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -164,9 +186,10 @@ footer.dev nav a:hover{color:var(--accent)}
 }
 
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "مسار", "url": "https://qalabi.github.io/", "inLanguage": "ar", "description": "مسار شركة واحدة، تحتها منتجات مستقلة: مدار نظام الإدارة، العيادات، الوظائف، سور للحماية، مدقق لفحص الفواتير، و«تردد» لترددات القنوات. عربي أولًا، وكل موقع يفتح من غير حساب."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "مسار", "url": "https://qalabi.github.io/", "inLanguage": ["ar","en"], "description": "مسار شركة واحدة، تحتها منتجات مستقلة: مدار نظام الإدارة، العيادات، الوظائف، سور للحماية، مدقق لفحص الفواتير، و«تردد» لترددات القنوات. عربي أولًا، وكل موقع يفتح من غير حساب."}</script>
 </head>
 <body>
+<a class="skip" href="#products" data-en="Skip to products">تخطَّ إلى المنتجات</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><span class="dot" aria-hidden="true"></span><span>مسار<small>MASAR</small></span></a>
@@ -210,19 +233,22 @@ footer.dev nav a:hover{color:var(--accent)}
     <section class="group" id="products">
       <h2 data-en="Sites and products">المواقع والمنتجات</h2>
       <p class="sub" data-en="Independent sites. Each opens on its own, with no account.">مواقع مستقلة، كل واحد يفتح لوحده ومن غير حساب.</p>
+      <div class="searchwrap">
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="دوّر على منتج: فواتير، وظائف، قوالب…" data-en-ph="Find a product: invoices, jobs, templates…" aria-label="بحث في المنتجات">
+      </div>
 
       <h3 data-en="Tools">أدوات</h3>
       <div class="grid">
         <a class="card" href="https://qalabi.github.io/invoice-check/">
           <span class="kind" data-en="Accounting tool">أداة محاسبية</span>
-          <h4 data-en="Madq"><span>مدقق</span><span>Madq</span></h4>
+          <h4 data-en="Mudaqqiq"><span>مدقق</span><span>Mudaqqiq</span></h4>
           <span class="what" data-en="Invoice checker">فحص الفواتير</span>
           <p data-en="Checks e-invoices before you send them: nine checks on your files, a review pass, and an export. Files are checked on your own device.">فحص فواتير إلكترونية قبل الإرسال: تسع فحوص على ملفاتك، ومراجعة، وتصدير. الملفات بتتفحص على جهازك.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
         </a>
         <a class="card" href="https://qalabi.github.io/channel-frequencies/">
           <span class="kind" data-en="Reference data">مرجع بيانات</span>
-          <h4 data-en="Taradod"><span>تردد</span><span>Nitaq</span></h4>
+          <h4 data-en="Taraddud"><span>تردد</span><span>Taraddud</span></h4>
           <span class="what" data-en="Channel frequencies">ترددات القنوات</span>
           <p data-en="Satellite channel frequencies on Nilesat, Badr, Hotbird, Turksat and Eutelsat: frequency, polarisation and symbol rate, one page per satellite.">ترددات القنوات على نايل سات وبدر وهوتبيرد وتركسات ويوتلسات: التردد والاستقطاب ومعدل الترميز، بصفحة لكل قمر.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
@@ -238,7 +264,7 @@ footer.dev nav a:hover{color:var(--accent)}
           <span class="kind" data-en="Calculator">أداة حسابية</span>
           <h4 data-en="Hasila"><span>حصيلة</span><span>Hasila</span></h4>
           <span class="what" data-en="Yield calculator">حاسبة العائد</span>
-          <p data-en="What a savings certificate pays: put in the amount, the rate and the term, and see the monthly, yearly and end-of-term return.">العائد على شهادة ادخار: تكتب المبلغ والسعر والمدة، وتشوف العائد الشهري والسنوي وفي نهاية المدة.</p>
+          <p data-en="Savings yield: put in the amount, the rate and the term, and see the monthly, yearly and end-of-term return.">حاسبة عائد الادخار: تكتب المبلغ والسعر والمدة، وتشوف العائد الشهري والسنوي وفي نهاية المدة.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
         </a>
         <a class="card" href="https://qalabi.github.io/thanaweya-score/">
@@ -254,21 +280,21 @@ footer.dev nav a:hover{color:var(--accent)}
       <div class="grid">
         <a class="card" href="https://qalabi.github.io/jobs-site/">
           <span class="kind" data-en="Job board">وظائف</span>
-          <h4 data-en="Qitaf"><span>الوظائف</span><span>Qitaf</span></h4>
+          <h4 data-en="Al-Wazaef"><span>الوظائف</span><span>Al-Wazaef</span></h4>
           <span class="what" data-en="Job board">موقع الوظائف</span>
           <p data-en="Job ads gathered from open sources, filtered by country and searchable by keyword. Refreshed from the sources themselves.">إعلانات وظائف من مصادر مفتوحة، بفلترة بالدولة، وبحث بالكلمة. تتحدث من المصادر نفسها.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
         </a>
         <a class="card" href="https://qalabi.github.io/books-forum/">
           <span class="kind" data-en="Community">مجتمع</span>
-          <h4 data-en="Mutaraha"><span>منتدى</span><span>Mutaraha</span></h4>
+          <h4 data-en="Books Forum"><span>منتدى</span><span>Books Forum</span></h4>
           <span class="what" data-en="Books forum">منتدى الكتب</span>
           <p data-en="An Arabic reading community: a library, posts, discussions about books, and a section for publishing your own.">مجتمع قراءة عربي: مكتبة، منشورات، ونقاشات حول الكتب، وقسم لنشر كتابك.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
         </a>
         <a class="card" href="https://qalabi.github.io/clinic-directory-world/">
           <span class="kind" data-en="Directory">دليل</span>
-          <h4 data-en="Al-Eyadat"><span>العيادات</span><span>Iyadat</span></h4>
+          <h4 data-en="Clinics"><span>العيادات</span><span>Clinics</span></h4>
           <span class="what" data-en="Worldwide clinic directory">دليل العيادات العالمي</span>
           <p data-en="A directory of hospitals and clinics around the world, with links to official sources, in Arabic and English.">دليل مستشفيات وعيادات حول العالم، بروابط المصادر الرسمية، وبالعربي والإنجليزي.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
@@ -278,9 +304,9 @@ footer.dev nav a:hover{color:var(--accent)}
       <h3 class="tight" data-en="Stores and security">متاجر وأمان</h3>
       <div class="grid">
         <a class="card" href="https://qalabi.github.io/sakina/">
-          <span class="kind" data-en="Store">متجر</span>
+          <span class="kind" data-en="Catalogue">كتالوج</span>
           <h4 data-en="Sakina"><span>سكينة</span><span>Sakina</span></h4>
-          <span class="what" data-en="Gift store">متجر الهدايا</span>
+          <span class="what" data-en="Gift catalogue">كتالوج الهدايا</span>
           <p data-en="Gifts and home products with a calm look, in a clear Arabic and English design built for phones.">هدايا ومنتجات للمنزل بهوية هادئة، بتصميم عربي وإنجليزي واضح على الموبايل.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
         </a>
@@ -288,12 +314,12 @@ footer.dev nav a:hover{color:var(--accent)}
           <span class="kind" data-en="Store">متجر</span>
           <h4 data-en="Naseej"><span>نَسيج</span><span>Naseej</span></h4>
           <span class="what" data-en="Printed clothing">ملابس مطبوعة</span>
-          <p data-en="An oversized hoodie with one design, printed and made after you order, shipped to most governorates.">هودي أوفر سايز بتصميم واحد، بيتطبع ويتعمل بعد الطلب، والشحن لمعظم المحافظات.</p>
+          <p data-en="An oversized hoodie with one design, printed and made after you order.">هودي أوفر سايز بتصميم واحد، بيتطبع ويتعمل بعد ما تطلب.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
         </a>
         <a class="card" href="https://qalabi.github.io/hisn/">
           <span class="kind" data-en="Security">أمان</span>
-          <h4 data-en="Maqil"><span>سور</span><span>Maqil</span></h4>
+          <h4 data-en="Sur"><span>سور</span><span>Sur</span></h4>
           <span class="what" data-en="Security site">موقع الحماية</span>
           <p data-en="A protection system built from free open-source tools, with packages that match the size of what you protect.">نظام حماية مبني من أدوات حرة مفتوحة المصدر، بباقات على قد حجم اللي بتحميه.</p>
           <span class="go" data-en="Open ←">افتح ←</span>
@@ -310,6 +336,7 @@ footer.dev nav a:hover{color:var(--accent)}
           <span class="go" data-en="Take a look ←">شوف ←</span>
         </a>
       </div>
+      <p class="empty" id="empty" data-en="Nothing here matches that word. Try another one.">مفيش منتج بالاسم ده. جرّب كلمة تانية.</p>
     </section>
 
     <section class="how" id="how">
@@ -336,10 +363,18 @@ footer.dev nav a:hover{color:var(--accent)}
       <a class="brand" href="/"><span class="dot" aria-hidden="true"></span><span>مسار<small>MASAR</small></span></a>
       <nav aria-label="مواقع المجموعة">
         <a href="https://qalabi.github.io/masar/" data-en="Madar">مدار</a>
-        <a href="https://qalabi.github.io/invoice-check/" data-en="Madq">مدقق</a>
-        <a href="https://qalabi.github.io/jobs-site/" data-en="Qitaf">الوظائف</a>
-        <a href="https://qalabi.github.io/clinic-directory-world/" data-en="Al-Eyadat">العيادات</a>
-        <a href="https://qalabi.github.io/hisn/" data-en="Maqil">سور</a>
+        <a href="https://qalabi.github.io/invoice-check/" data-en="Mudaqqiq">مدقق</a>
+        <a href="https://qalabi.github.io/jobs-site/" data-en="Al-Wazaef">الوظائف</a>
+        <a href="https://qalabi.github.io/clinic-directory-world/" data-en="Clinics">العيادات</a>
+        <a href="https://qalabi.github.io/hisn/" data-en="Sur">سور</a>
+        <a href="https://qalabi.github.io/channel-frequencies/" data-en="Taraddud">تردد</a>
+        <a href="https://qalabi.github.io/qalabi/" data-en="Qalabi">قالبي</a>
+        <a href="https://qalabi.github.io/books-forum/" data-en="Books Forum">منتدى الكتب</a>
+        <a href="https://qalabi.github.io/sakina/" data-en="Sakina">سكينة</a>
+        <a href="https://store-smpe.netlify.app/" data-en="Naseej">نَسيج</a>
+        <a href="https://qalabi.github.io/savings-yield/" data-en="Hasila">حصيلة</a>
+        <a href="https://qalabi.github.io/thanaweya-score/" data-en="Taqdir">تقدير</a>
+        <a href="https://qalabi.github.io/capontra-site/" data-en="Capontra">كابنترا</a>
       </nav>
     </div>
   </footer>
@@ -356,28 +391,97 @@ footer.dev nav a:hover{color:var(--accent)}
 
 <script>
 (function(){
-  var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  var html = document.documentElement;
+  var all = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  var nodes = all.filter(function(el){ return el.tagName !== 'META' && el.tagName !== 'INPUT'; });
   nodes.forEach(function(el){ if(!el.hasAttribute('data-ar')) el.setAttribute('data-ar', el.innerHTML); });
   var btns = Array.prototype.slice.call(document.querySelectorAll('.lang button'));
-  function apply(lang){
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var ogTitle = document.querySelector('meta[property="og:title"]');
+  var ogDesc = document.querySelector('meta[property="og:description"]');
+  var search = document.getElementById('q');
+  var empty = document.getElementById('empty');
+  var arTitle = document.title;
+  var arDesc = metaDesc ? metaDesc.getAttribute('content') : '';
+  var enTitle = html.getAttribute('data-en-title') || arTitle;
+  var enDesc = html.getAttribute('data-en-desc') || arDesc;
+  var arPh = search ? search.getAttribute('placeholder') : '';
+  var enPh = search ? (search.getAttribute('data-en-ph') || arPh) : '';
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.group .card'));
+  function hay(el){
+    var t = el.textContent || '';
+    var list = el.querySelectorAll('[data-en],[data-ar]');
+    for(var i=0;i<list.length;i++){
+      t += ' ' + (list[i].getAttribute('data-en')||'') + ' ' + (list[i].getAttribute('data-ar')||'');
+    }
+    var a = el.getAttribute('data-en'); if(a) t += ' ' + a;
+    var b = el.getAttribute('data-ar'); if(b) t += ' ' + b;
+    var h = el.getAttribute('href'); if(h) t += ' ' + h.replace(/https?:\/\//,'').replace(/[-\/.]/g,' ');
+    return t.toLowerCase().replace(/\s+/g,' ');
+  }
+  cards.forEach(function(c){ c._hay = hay(c); });
+  function filter(){
+    if(!search) return;
+    var q = (search.value || '').trim().toLowerCase();
+    var grids = Array.prototype.slice.call(document.querySelectorAll('.group .grid'));
+    var any = false;
+    grids.forEach(function(g){
+      var shown = 0;
+      Array.prototype.slice.call(g.children).forEach(function(card){
+        var m = !q || (card._hay || '').indexOf(q) > -1;
+        card.hidden = !m;
+        if(m) shown++;
+      });
+      g.hidden = shown === 0;
+      var h = g.previousElementSibling;
+      if(h && h.tagName === 'H3') h.hidden = shown === 0;
+      if(shown > 0) any = true;
+    });
+    if(empty) empty.classList.toggle('on', !!q && !any);
+  }
+  if(search){
+    search.addEventListener('input', filter);
+    search.addEventListener('search', filter);
+  }
+
+  function apply(lang, updateUrl){
     var en = lang === 'en';
-    document.documentElement.lang = en ? 'en' : 'ar';
-    document.documentElement.dir = en ? 'ltr' : 'rtl';
+    html.lang = en ? 'en' : 'ar';
+    html.dir = en ? 'ltr' : 'rtl';
     nodes.forEach(function(el){
       var v = en ? el.getAttribute('data-en') : el.getAttribute('data-ar');
       if (v !== null) el.innerHTML = v;
     });
+    document.title = en ? enTitle : arTitle;
+    if(metaDesc) metaDesc.setAttribute('content', en ? enDesc : arDesc);
+    if(ogTitle) ogTitle.setAttribute('content', en ? enTitle : arTitle);
+    if(ogDesc) ogDesc.setAttribute('content', en ? enDesc : arDesc);
+    if(search){
+      search.setAttribute('placeholder', en ? enPh : arPh);
+      search.setAttribute('aria-label', en ? 'Search products' : 'بحث في المنتجات');
+    }
     btns.forEach(function(b){
       b.setAttribute('aria-pressed', b.getAttribute('data-lang') === (en ? 'en' : 'ar') ? 'true' : 'false');
     });
     try { localStorage.setItem('masar-portal-lang', en ? 'en' : 'ar'); } catch(e){}
+    if(updateUrl){
+      try{
+        var u = new URL(location.href);
+        if(en){ u.searchParams.set('lang','en'); } else { u.searchParams.delete('lang'); }
+        history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
+      }catch(e){}
+    }
   }
   btns.forEach(function(b){
-    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); });
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-lang'), true); filter(); });
   });
-  var saved = 'ar';
-  try { saved = localStorage.getItem('masar-portal-lang') || 'ar'; } catch(e){}
-  if (saved === 'en') apply('en');
+  var fromUrl = null;
+  try { fromUrl = new URLSearchParams(location.search).get('lang'); } catch(e){}
+  var saved = fromUrl || 'ar';
+  if(!fromUrl){ try { saved = localStorage.getItem('masar-portal-lang') || 'ar'; } catch(e){} }
+  if(saved === 'en') apply('en', false);
+  filter();
 })();
 </script>
 </body>
