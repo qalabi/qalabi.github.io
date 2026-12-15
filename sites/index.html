@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://qalabi.github.io/sites/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="كل المواقع وروابطها — دليل للمطوّر | مسار">
-<meta property="og:description" content="11 موقعاً: الاسم، الرابط الحي، رابط المستودع، وأين تعيش البيانات المتغيرة.">
+<meta property="og:description" content="12 موقعاً: الاسم، الرابط الحي، رابط المستودع، وأين تعيش البيانات المتغيرة.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:url" content="https://qalabi.github.io/sites/">
@@ -216,13 +216,14 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
 
 <main class="wrap">
   <div class="hero" style="padding-bottom:10px">
-    <span class="kicker">11 موقعاً · دليل للمطوّر</span>
+    <span class="kicker">12 موقعاً · دليل للمطوّر</span>
     <h1>كل المواقع وروابطها<span class="en">Every site, its live URL and its repo</span></h1>
     <p class="lede">دي مواقع ثابتة على GitHub Pages: مفيش سيرفر خاص بينا ولا قاعدة بيانات خاصة بينا. معناها إن أي تعديل بيتعمل بملف في المستودع، وأول ما تعمل push على فرع main الموقع بيتحدث لوحده في دقيقة أو اتنين، ومفيش لوحة تحكم ولا تسجيل دخول لإدارة المحتوى؛ الحاجات الوحيدة اللي بتتحرك لوحدها هي بيانات الوظائف (بتتبني كل يوم)، وحسابات مستخدمي الوظائف في Supabase، وتعليقات منتدى الكتب في Firestore.</p>
   </div>
 
   <div class="toc" aria-label="روابط سريعة">
-      <a href="#qalabi">مسار</a>
+      <a href="#masar">مدار</a>
+      <a href="#qalabi">قالبي</a>
       <a href="#modaqeq">مدقّق</a>
       <a href="#capontra">كابونترا</a>
       <a href="#clinic">دليل المستشفيات والعيادات</a>
@@ -237,8 +238,17 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
 
   <section id="sites">
     <div class="devlist">
+    <article class="site" id="masar">
+      <h3>مدار<span>Madar</span></h3>
+      <p>نظام إدارة واحد للمؤسسة كلها: التعليم والصحة والجهات الحكومية والأعمال في حساب واحد، ببيانات وتقارير وتصدير.</p>
+      <p><b>البيانات المتغيرة:</b> حالة مساحة العمل في <code>localStorage</code>، والوحدات في ملفات <code>*.js</code> جوه الريبو. مفيش سيرفر ولا قاعدة بيانات.</p>
+      <div class="urls">
+        <div><b>الموقع</b><a href="https://qalabi.github.io/masar/" rel="noopener">https://qalabi.github.io/masar/</a></div>
+        <div><b>المستودع</b><a href="https://github.com/qalabi/masar" rel="noopener">https://github.com/qalabi/masar</a></div>
+      </div>
+    </article>
     <article class="site" id="qalabi">
-      <h3>مسار<span>Masar</span></h3>
+      <h3>قالبي<span>Qalabi</span></h3>
       <p>قوالب مواقع جاهزة وحزم موارد لأصحاب المشاريع الصغيرة، بديمو حي لكل قالب، والطلب من فورم.</p>
       <p><b>البيانات المتغيرة:</b> ملفات كل قالب في مجلد <code>t/</code> (مجلد لكل قالب)، والكتالوج في <code>index.html</code>. مفيش بناء ولا قاعدة بيانات، ونماذج الطلب بترسل على Web3Forms.</p>
       <div class="urls">
