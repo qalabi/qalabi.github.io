@@ -6,7 +6,7 @@ var SITES=[
  'Adzuna وJooble متربطين.',
  'الإعلانات بتيجي من 14 مصدر مفتوح، والتحديث اليومي شغال.'
 ]},
-{id:'clinic',name:'دليل العيادات',what:'clinic-directory',url:'https://qalabi.github.io/clinic-directory/',items:[
+{id:'clinic',name:'دليل العيادات',what:'clinic-directory',url:'https://qalabi.github.io/clinic-directory-world/',items:[
  {id:'c1',title:'نسخة عربية بمناطق محلية',missing:'العرض الحالي إنجليزي ومناطقه لندن (Soho وCamden وGreenwich).',why:'ده اللي هتفرجه على أي عيادة، ولازم تشوف نفسها فيه من أول نظرة.',time:'يومين'},
  {id:'c2',title:'صفحة لكل عيادة بزرار اتصال وواتساب',missing:'بطاقة العيادة بتظهر في القايمة بس.',why:'المريض مش هيستنى، لازم يوصل للعيادة بضغطة واحدة، وده الحاجة اللي هتبيعها للعيادة.',time:'يوم واحد'},
  {id:'c3',title:'نموذج سجّل عيادتك',missing:'مفيش طريقة للعيادة تطلب تتضاف.',why:'يخليك تجمع عيادات من غير ما تكلم كل واحدة، وتوصلك الطلبات على واتساب.',time:'نص يوم'}
