@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كل المواقع وروابطها — دليل للمطوّر | مسار</title>
-<meta name="description" content="قائمة بكل مواقع مجموعة مسار: الاسم، الرابط الحي، رابط المستودع، وصف الموقع، وأين تعيش بياناته المتغيرة.">
+<title>المواقع — فهرس المواقع الشغالة | مسار</title>
+<meta name="description" content="فهرس المواقع الشغالة: الاسم والرابط الحي، مرتبة ومرقّمة.">
 <link rel="canonical" href="https://qalabi.github.io/sites/">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="كل المواقع وروابطها — دليل للمطوّر | مسار">
-<meta property="og:description" content="15 موقعاً: الاسم، الرابط الحي، رابط المستودع، وأين تعيش البيانات المتغيرة.">
+<meta property="og:title" content="المواقع — فهرس المواقع الشغالة | مسار">
+<meta property="og:description" content="فهرس المواقع الشغالة، مرقّم، بالاسم والرابط الحي.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:url" content="https://qalabi.github.io/sites/">
@@ -201,7 +201,15 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
 @media(max-width:560px){.urls div{grid-template-columns:1fr;gap:2px}.site{padding:16px}}
 
 </style>
-<meta property="og:site_name" content="مسار"></head>
+<meta property="og:site_name" content="مسار">
+<style>
+  .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:18px 0 30px}
+  .sgrid .site{position:relative;margin:0}
+  .snum{position:absolute;inset-inline-start:14px;top:12px;font-size:13px;font-weight:800;color:#8a8f99;letter-spacing:.5px}
+  .surl{font-size:13px;color:#5b6470;word-break:break-all}
+  .surl a{color:#0b6b4d;font-weight:600;text-decoration:none}
+</style>
+</head>
 <body>
 <header class="top">
   <div class="wrap">
@@ -215,174 +223,86 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
 </header>
 
 <main class="wrap">
-  <div class="hero" style="padding-bottom:10px">
-    <span class="kicker">15 موقعاً · دليل للمطوّر</span>
-    <h1>كل المواقع وروابطها<span class="en">Every site, its live URL and its repo</span></h1>
-    <p class="lede">دي مواقع ثابتة على GitHub Pages: مفيش سيرفر خاص بينا ولا قاعدة بيانات خاصة بينا. معناها إن أي تعديل بيتعمل بملف في المستودع، وأول ما تعمل push على فرع main الموقع بيتحدث لوحده في دقيقة أو اتنين، ومفيش لوحة تحكم ولا تسجيل دخول لإدارة المحتوى؛ الحاجات الوحيدة اللي بتتحرك لوحدها هي بيانات الوظائف (بتتبني كل يوم)، وحسابات مستخدمي الوظائف في Supabase، وتعليقات منتدى الكتب في Firestore.</p>
+  <div class="hero" style="padding-bottom:6px">
+    <span class="kicker">12 موقعاً شغّالاً · فهرس واحد</span>
+    <h1>المواقع<span class="en">Every live site, numbered</span></h1>
+    <p class="lede">كل موقع شغّال، بالاسم والرابط الحي، مرقّم من ١ لـ12. مفيش روابط قديمة ولا صفحات محوّلة هنا: القديم بيفتح وبيحوّلك، وبس.</p>
   </div>
-
-  <div class="toc" aria-label="روابط سريعة">
-      <a href="#masar">مدار</a>
-      <a href="#qalabi">قالبي</a>
-      <a href="#mujaz">موجز</a>
-      <a href="#modaqeq">مدقّق</a>
-      <a href="#capontra">كابونترا</a>
-      <a href="#clinic">دليل المستشفيات والعيادات</a>
-      <a href="#jobs">وظائف</a>
-      <a href="#store">نيش</a>
-      <a href="#soor">سُور</a>
-      <a href="#freq">ترددات القنوات</a>
-      <a href="#sakina">سكينة</a>
-      <a href="#savings">حصيلة</a>
-      <a href="#thanaweya">تقدير</a>
-      <a href="#books">منتدى الكتب</a>
-      <a href="#portal">مسار — البوابة</a>
+  <div class="sgrid">
+    <article class="site" id="s1">
+      <div class="snum">01</div>
+      <h2>مدقق</h2>
+      <p>فحص الفواتير والملفات، وفيه ٨ أوضاع تحليل</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/" rel="noopener">https://qalabi.github.io/invoice-check/</a></div>
+    </article>
+    <article class="site" id="s2">
+      <div class="snum">02</div>
+      <h2>وظائف</h2>
+      <p>وظائف من كل العالم، ودليل الحرفيين</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/jobs-site/" rel="noopener">https://qalabi.github.io/jobs-site/</a></div>
+    </article>
+    <article class="site" id="s3">
+      <div class="snum">03</div>
+      <h2>قالبي</h2>
+      <p>قوالب مواقع عربية جاهزة</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/qalabi/" rel="noopener">https://qalabi.github.io/qalabi/</a></div>
+    </article>
+    <article class="site" id="s4">
+      <div class="snum">04</div>
+      <h2>مسار</h2>
+      <p>نظام إدارة لمؤسسة واحدة</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/masar/" rel="noopener">https://qalabi.github.io/masar/</a></div>
+    </article>
+    <article class="site" id="s5">
+      <div class="snum">05</div>
+      <h2>العيادات العالمي</h2>
+      <p>دليل مستشفيات وعيادات من كل العالم</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/clinic-directory-world/" rel="noopener">https://qalabi.github.io/clinic-directory-world/</a></div>
+    </article>
+    <article class="site" id="s6">
+      <div class="snum">06</div>
+      <h2>حصن</h2>
+      <p>أنظمة حماية حسب نوعك</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/hisn/" rel="noopener">https://qalabi.github.io/hisn/</a></div>
+    </article>
+    <article class="site" id="s7">
+      <div class="snum">07</div>
+      <h2>سكينة</h2>
+      <p>متجر منتجات إسلامية (كتالوج)</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/sakina/" rel="noopener">https://qalabi.github.io/sakina/</a></div>
+    </article>
+    <article class="site" id="s8">
+      <div class="snum">08</div>
+      <h2>تردد</h2>
+      <p>ترددات القنوات الفضائية</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/channel-frequencies/" rel="noopener">https://qalabi.github.io/channel-frequencies/</a></div>
+    </article>
+    <article class="site" id="s9">
+      <div class="snum">09</div>
+      <h2>منتدى الكتب</h2>
+      <p>منتدى كتب واقتباسات</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/books-forum/" rel="noopener">https://qalabi.github.io/books-forum/</a></div>
+    </article>
+    <article class="site" id="s10">
+      <div class="snum">10</div>
+      <h2>كابنترا</h2>
+      <p>منصة مستثمرين ومؤسسين وبنوك</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/capontra-site/" rel="noopener">https://qalabi.github.io/capontra-site/</a></div>
+    </article>
+    <article class="site" id="s11">
+      <div class="snum">11</div>
+      <h2>نتائج البوت</h2>
+      <p>نتائج اختبار بوت التداول</p>
+      <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/bot-results/" rel="noopener">https://qalabi.github.io/bot-results/</a></div>
+    </article>
+    <article class="site" id="s12">
+      <div class="snum">12</div>
+      <h2>نسيج</h2>
+      <p>متجر ملابس مطبوعة</p>
+      <div class="surl"><b>الموقع</b><a href="https://naseej.pages.dev/" rel="noopener">https://naseej.pages.dev/</a></div>
+    </article>
   </div>
-
-  <section id="sites">
-    <div class="devlist">
-    <article class="site" id="masar">
-      <h3>مدار<span>Madar</span></h3>
-      <p>نظام إدارة واحد للمؤسسة كلها: التعليم والصحة والجهات الحكومية والأعمال في حساب واحد، ببيانات وتقارير وتصدير.</p>
-      <p><b>البيانات المتغيرة:</b> حالة مساحة العمل في <code>localStorage</code>، والوحدات في ملفات <code>*.js</code> جوه الريبو. مفيش سيرفر ولا قاعدة بيانات.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/masar/" rel="noopener">https://qalabi.github.io/masar/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/masar" rel="noopener">https://github.com/qalabi/masar</a></div>
-      </div>
-    </article>
-    <article class="site" id="mujaz">
-      <h3>موجز<span>Muwjaz</span></h3>
-      <p>التقرير المالي الشهري بقى وضع جوه مدقق: «تقرير مالي شهري». ترفع ملف الشهر فتطلع الدخل والمصروفات والصافي وأكبر بند ومقارنة بالشهر اللي فات.</p>
-      <p><b>البيانات المتغيرة:</b> المحرّك في <code>invoice-check/madq-month-core.js</code> (نسخة من core.js بتاع موجز)، والواجهة في <code>madq-month.js</code>. وضع «التقرير المالي الشهري» جوه مدقق.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/?mode=month" rel="noopener">https://qalabi.github.io/invoice-check/?mode=month</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/mujaz" rel="noopener">https://github.com/qalabi/mujaz</a></div>
-      </div>
-    </article>
-    <article class="site" id="qalabi">
-      <h3>قالبي<span>Qalabi</span></h3>
-      <p>قوالب مواقع جاهزة وحزم موارد لأصحاب المشاريع الصغيرة، بديمو حي لكل قالب، والطلب من فورم.</p>
-      <p><b>البيانات المتغيرة:</b> ملفات كل قالب في مجلد <code>t/</code> (مجلد لكل قالب)، والكتالوج في <code>index.html</code>. مفيش بناء ولا قاعدة بيانات، ونماذج الطلب بترسل على Web3Forms.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/qalabi/" rel="noopener">https://qalabi.github.io/qalabi/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/qalabi" rel="noopener">https://github.com/qalabi/qalabi</a></div>
-      </div>
-    </article>
-    <article class="site" id="modaqeq">
-      <h3>مدقّق<span>Modaqeq</span></h3>
-      <p>فحص فواتير إلكترونية قبل الإرسال: تسع فحوص على الملف، ومراجعة، وتصدير. الفحص كله على جهاز الزائر.</p>
-      <p><b>البيانات المتغيرة:</b> الكود كله في <code>index.html</code> (حوالي 517 كيلوبايت) ومعه <code>xlsx.full.min.js</code>. الملفات اللي بتتفحص مش بتترفع ومش بتتخزن.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/" rel="noopener">https://qalabi.github.io/invoice-check/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/invoice-check" rel="noopener">https://github.com/qalabi/invoice-check</a></div>
-      </div>
-    </article>
-    <article class="site" id="capontra">
-      <h3>كابونترا<span>Capontra</span></h3>
-      <p>عرض تجريبي لموقع شركة: واجهة، بيانات تجريبية، وتنقل بالهاش. الدفع وKYC مكانهم محجوز مش شغال.</p>
-      <p><b>البيانات المتغيرة:</b> البيانات التجريبية في <code>data.js</code>، وحالة التطبيق في <code>localStorage</code>. مفيش قاعدة بيانات ولا سيرفر.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/capontra-site/" rel="noopener">https://qalabi.github.io/capontra-site/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/capontra-site" rel="noopener">https://github.com/qalabi/capontra-site</a></div>
-      </div>
-    </article>
-    <article class="site" id="clinic">
-      <h3>دليل المستشفيات والعيادات<span>Clinic Directory</span></h3>
-      <p>دليل مستشفيات وعيادات حول العالم، لكل دولة صفحة، وكل معلومة بمصدرها وتاريخ مراجعتها.</p>
-      <p><b>البيانات المتغيرة:</b> بيانات كل دولة في مجلد <code>data/</code> (199 ملف JSON من Wikidata بترخيص CC0)، ومعها صفحة لكل دولة زي <code>c-eg.html</code>. سكربتات التوليد مش في المستودع، في أرشيف <code>qalabi-projects</code> الخاص.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/clinic-directory-world/" rel="noopener">https://qalabi.github.io/clinic-directory-world/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/clinic-directory-world" rel="noopener">https://github.com/qalabi/clinic-directory-world</a></div>
-      </div>
-    </article>
-    <article class="site" id="jobs">
-      <h3>وظائف<span>Jobs</span></h3>
-      <p>إعلانات وظائف من مصادر مفتوحة، بفلترة بالدولة وبحث بالكلمة، ومعاها أدوات مجانية للباحث عن شغل.</p>
-      <p><b>البيانات المتغيرة:</b> <code>data.json</code> بيتبنى كل يوم 01:00 UTC من <code>.github/workflows/refresh.yml</code> اللي بيشغل <code>scripts/refresh.mjs</code>. حسابات المستخدمين والسير الذاتية في Supabase، وجداولها وقواعد RLS في لوحة Supabase مش في المستودع.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/jobs-site/" rel="noopener">https://qalabi.github.io/jobs-site/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/jobs-site" rel="noopener">https://github.com/qalabi/jobs-site</a></div>
-      </div>
-    </article>
-    <article class="site" id="store">
-      <h3>نَسيج<span>Store</span></h3>
-      <p>صفحة منتج واحدة: هودي أوفر سايز مطبوع، بطلب من فورم. صفحة واحدة تعمل كتطبيق على الموبايل.</p>
-      <p><b>البيانات المتغيرة:</b> كل حاجة في <code>index.html</code>، وإعدادات السعر والشحن في كائن <code>CFG</code> فوق السكربت. الصور في <code>images/</code>، والطلبات بتروح على Web3Forms، والدفع عند الاستلام مطفأ.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://naseej.pages.dev/" rel="noopener">https://naseej.pages.dev/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/store" rel="noopener">https://github.com/qalabi/store</a></div>
-      </div>
-    </article>
-    <article class="site" id="soor">
-      <h3>سُور<span>Soor</span></h3>
-      <p>نظام حماية واحد مبني من أدوات حرة مفتوحة المصدر: اختار اللي بتحميه وتطلع لك حزمة بخطة نشر وخط أساس ودليل حادث.</p>
-      <p><b>البيانات المتغيرة:</b> <code>data/system.json</code> و<code>data/tools.json</code> و<code>data/countries.json</code> ومعاهم <code>data.js</code> و<code>bdata.js</code>. مفيش طلبات خارجية ولا مفاتيح.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/hisn/" rel="noopener">https://qalabi.github.io/hisn/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/hisn" rel="noopener">https://github.com/qalabi/hisn</a></div>
-      </div>
-    </article>
-    <article class="site" id="freq">
-      <h3>ترددات القنوات<span>Frequencies</span></h3>
-      <p>ترددات القنوات على نايل سات وبدر وهوتبيرد وغيرها: التردد والاستقطاب ومعدل الترميز، بصفحة لكل قمر.</p>
-      <p><b>البيانات المتغيرة:</b> <code>data.json</code> هو المصدر، و<code>build.py</code> بيولّد حوالي 220 صفحة منه (الأقمار والقنوات والتنبيهات والتغييرات والـsitemap). سكربت السحب <code>scrape.js</code> مش في المستودع.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/channel-frequencies/" rel="noopener">https://qalabi.github.io/channel-frequencies/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/channel-frequencies" rel="noopener">https://github.com/qalabi/channel-frequencies</a></div>
-      </div>
-    </article>
-    <article class="site" id="sakina">
-      <h3>سكينة<span>Sakina</span></h3>
-      <p>واجهة متجر عربي للتجربة: مبدّل تصميم ومعاينة للمنتجات. الطلب مش مفتوح والأسعار توضيحية.</p>
-      <p><b>البيانات المتغيرة:</b> المنتجات في <code>js/data.js</code> و<code>js/app.js</code> بيبني الواجهة، والصور SVG في <code>images/</code>. مفيش دفع ولا قاعدة بيانات.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/sakina/" rel="noopener">https://qalabi.github.io/sakina/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/sakina" rel="noopener">https://github.com/qalabi/sakina</a></div>
-      </div>
-    </article>
-    <article class="site" id="savings">
-      <h3>حصيلة<span>Savings Yield</span></h3>
-      <p>حاسبة عائد الادخار: تكتب المبلغ ونسبة العائد السنوي والمدة، وتشوف العائد شهريًا وربع سنوي وسنوي والمبلغ في نهاية المدة.</p>
-      <p><b>البيانات المتغيرة:</b> مفيش بيانات خارجية ولا تخزين — الحساب كله في الصفحة نفسها، ومفيش إرسال لأي سيرفر.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/?mode=sav" rel="noopener">https://qalabi.github.io/invoice-check/?mode=sav</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/savings-yield" rel="noopener">https://github.com/qalabi/savings-yield</a></div>
-      </div>
-    </article>
-    <article class="site" id="thanaweya">
-      <h3>تقدير<span>Thanaweya Score</span></h3>
-      <p>حاسبة المجموع والنسبة المئوية لأي نظام درجات: تكتب النهاية العظمى ومجموعك، وتشوف النسبة والدرجات الناقصة للوصول لنسبة معينة.</p>
-      <p><b>البيانات المتغيرة:</b> مفيش بيانات خارجية ولا تخزين — الحساب في الصفحة، والنسب بتتحسب من الأرقام اللي تكتبها.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/?mode=score" rel="noopener">https://qalabi.github.io/invoice-check/?mode=score</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/thanaweya-score" rel="noopener">https://github.com/qalabi/thanaweya-score</a></div>
-      </div>
-    </article>
-    <article class="site" id="books">
-      <h3>منتدى الكتب<span>Books Forum</span></h3>
-      <p>مجتمع قراءة عربي: مكتبة، منشورات ونقاشات حول الكتب، وقسم لنشر كتاب.</p>
-      <p><b>البيانات المتغيرة:</b> Firestore مشروع <code>booksforumquotes</code> بمجموعتين <code>quotes</code> و<code>submissions</code>، والصفحة بتكلمه REST. قواعد الأمان في لوحة Firebase مش في المستودع.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/books-forum/" rel="noopener">https://qalabi.github.io/books-forum/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/books-forum" rel="noopener">https://github.com/qalabi/books-forum</a></div>
-      </div>
-    </article>
-    <article class="site" id="portal">
-      <h3>مسار — البوابة<span>Masar Group</span></h3>
-      <p>الصفحة الرئيسية للمجموعة وصفحة التحديثات ودليل المواقع.</p>
-      <p><b>البيانات المتغيرة:</b> <code>index.html</code> و<code>qg-footer.js</code> وملفات <code>upd*</code> و<code>updates-sites.html</code>، كلها ملفات ثابتة في المستودع.</p>
-      <div class="urls">
-        <div><b>الموقع</b><a href="https://qalabi.github.io/" rel="noopener">https://qalabi.github.io/</a></div>
-        <div><b>المستودع</b><a href="https://github.com/qalabi/qalabi.github.io" rel="noopener">https://github.com/qalabi/qalabi.github.io</a></div>
-      </div>
-    </article>
-    </div>
-  </section>
-
-  <div class="note">
-    <b>قبل ما تعتمد على القائمة:</b> كل رابط فوق اتفتح واتأكدنا إنه بيرجع 200 يوم 5 ديسمبر 2026. المستودعات كلها عامة على GitHub تحت الحساب <span dir="ltr">qalabi</span>، والنشر من فرع <span dir="ltr">main</span> من جذر المستودع. الأرشيف الخاص <code>qalabi-projects</code> فيه المصادر الأصلية وسكربتات التوليد، وهو مش منشور ومش جزء من أي رابط هنا.
-  </div>
-</main>
+</main></main>
 
 <footer class="dev">
   <div class="wrap">
