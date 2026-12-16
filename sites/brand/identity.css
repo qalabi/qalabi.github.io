@@ -16,7 +16,7 @@ body{font-family:'IBM Plex Sans Arabic','IBM Plex Sans',system-ui,-apple-system,
 .brand{gap:12px;font-size:20px;letter-spacing:-.2px}
 .brand .dot{
   width:34px;height:34px;border-radius:10px;background:var(--id-brand);
-  background-image:url('mark.svg');background-size:cover;background-position:center;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22 width=%2248%22 height=%2248%22 role=%22img%22 aria-label=%22%D9%81%D9%87%D8%B1%D8%B3 %D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9%22%3E%3Ctitle%3E%D9%81%D9%87%D8%B1%D8%B3 %D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9%3C/title%3E%3Crect x=%223%22 y=%223%22 width=%2242%22 height=%2242%22 rx=%2211%22 fill=%22%230B6B4D%22/%3E%3Cg fill=%22%23FFFFFF%22%3E%3Crect x=%2211%22 y=%2211%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2220.5%22 y=%2211%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2230%22 y=%2211%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2211%22 y=%2220.5%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2220.5%22 y=%2220.5%22 width=%227%22 height=%227%22 rx=%222%22 opacity=%22.55%22/%3E%3Crect x=%2230%22 y=%2220.5%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2211%22 y=%2230%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2220.5%22 y=%2230%22 width=%227%22 height=%227%22 rx=%222%22/%3E%3Crect x=%2230%22 y=%2230%22 width=%227%22 height=%227%22 rx=%222%22 opacity=%22.55%22/%3E%3C/g%3E%3C/svg%3E");background-size:cover;background-position:center;
   box-shadow:0 2px 6px rgba(11,107,77,.28);
 }
 .brand small{color:var(--id-ink2);font-size:11px;letter-spacing:.8px}
