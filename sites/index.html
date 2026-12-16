@@ -167,7 +167,7 @@ footer.dev a{color:var(--ink2);border-bottom:1px solid #dde2e8}
 /* Flat design system: white / #f4f6f8 cards / 1px #dde2e8 borders / 10px radius / single green accent; dark via prefers-color-scheme */
 body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
 button,input,select,textarea{font-family:inherit}
-h1{font-size:clamp(1.3rem,2.6vw,1.6rem)!important;line-height:1.4!important;letter-spacing:0!important}
+h1{line-height:1.4!important;letter-spacing:0!important}
 h2{letter-spacing:0}
 .card,.kpi,.callout,.note,.panel,.sidecard,.alert-card,.elig,.rail,.sheet{border-radius:10px!important;box-shadow:none!important}
 .card:hover,.card:focus-within{transform:none!important;box-shadow:none!important}
@@ -178,7 +178,6 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
 @media(max-width:600px){.hero-visual-x{height:150px}}
 :root{--r:10px;--shadow:none}
 .hero-visual{height:clamp(150px,22vw,260px)!important;border-radius:10px!important;border:1px solid var(--line);box-shadow:none!important}
-.hero h1,.hero .title{font-size:clamp(1.4rem,3vw,1.8rem)!important}
 @media(prefers-color-scheme:dark){html{background:#fff;filter:invert(.92) hue-rotate(180deg)}html img,html video,html canvas,html picture,html iframe{filter:invert(1) hue-rotate(180deg)}}
 
 
@@ -212,6 +211,25 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
   .sgrid .site h2{font-size:19px;margin:2px 0 4px}
   .sgrid .site p{font-size:13.5px;color:#5b6470;margin:0 0 6px}
 </style>
+<style id="plexFont">/* خط واحد لكل المواقع */
+html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,li,td,th,a,span,div,strong,b,small,label{
+  font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif !important;
+}
+code,pre,kbd,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace !important}
+</style>
+<style id="typeScale">/* مقياس تايبوغرافي واحد: ٦ أحجام عناوين + ٣ للنص */
+html{font-size:16px}
+body{font-size:15px;line-height:1.7}
+h1,h2,h3,h4,h5,h6{margin-block-start:0;line-height:1.25}
+h1{font-size:clamp(28px,2.4vw + 20px,52px) !important}
+h2{font-size:clamp(24px,1.9vw + 18px,40px) !important}
+h3{font-size:clamp(20px,1.3vw + 16px,30px) !important}
+h4{font-size:clamp(18px,0.9vw + 15px,24px) !important}
+h5{font-size:clamp(16px,0.5vw + 15px,20px) !important}
+h6{font-size:clamp(14.5px,0.3vw + 14px,17px) !important}
+.lead,.intro,.lede{font-size:clamp(15px,0.4vw + 14px,17px)}
+small,.note,.muted{font-size:13px}
+</style>
 </head>
 <body>
 <header class="top">
@@ -234,79 +252,79 @@ input,select,textarea{border:1px solid var(--line,#dde2e8);border-radius:8px;min
   <div class="sgrid">
     <article class="site" id="s1">
       <div class="snum">01</div>
-      <h2>مدقق</h2>
+      <h3>مدقق</h3>
       <p>فحص الفواتير والملفات، وفيه ٨ أوضاع تحليل</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/invoice-check/" rel="noopener">https://qalabi.github.io/invoice-check/</a></div>
     </article>
     <article class="site" id="s2">
       <div class="snum">02</div>
-      <h2>وظائف</h2>
+      <h3>وظائف</h3>
       <p>وظائف من كل العالم، ودليل الحرفيين</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/jobs-site/" rel="noopener">https://qalabi.github.io/jobs-site/</a></div>
     </article>
     <article class="site" id="s3">
       <div class="snum">03</div>
-      <h2>قالبي</h2>
+      <h3>قالبي</h3>
       <p>قوالب مواقع عربية جاهزة</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/qalabi/" rel="noopener">https://qalabi.github.io/qalabi/</a></div>
     </article>
     <article class="site" id="s4">
       <div class="snum">04</div>
-      <h2>مسار</h2>
+      <h3>مسار</h3>
       <p>نظام إدارة لمؤسسة واحدة</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/masar/" rel="noopener">https://qalabi.github.io/masar/</a></div>
     </article>
     <article class="site" id="s5">
       <div class="snum">05</div>
-      <h2>العيادات العالمي</h2>
+      <h3>العيادات العالمي</h3>
       <p>دليل مستشفيات وعيادات من كل العالم</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/clinic-directory-world/" rel="noopener">https://qalabi.github.io/clinic-directory-world/</a></div>
     </article>
     <article class="site" id="s6">
       <div class="snum">06</div>
-      <h2>حصن</h2>
+      <h3>حصن</h3>
       <p>أنظمة حماية حسب نوعك</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/hisn/" rel="noopener">https://qalabi.github.io/hisn/</a></div>
     </article>
     <article class="site" id="s7">
       <div class="snum">07</div>
-      <h2>سكينة</h2>
+      <h3>سكينة</h3>
       <p>متجر منتجات إسلامية (كتالوج)</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/sakina/" rel="noopener">https://qalabi.github.io/sakina/</a></div>
     </article>
     <article class="site" id="s8">
       <div class="snum">08</div>
-      <h2>تردد</h2>
+      <h3>تردد</h3>
       <p>ترددات القنوات الفضائية</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/channel-frequencies/" rel="noopener">https://qalabi.github.io/channel-frequencies/</a></div>
     </article>
     <article class="site" id="s9">
       <div class="snum">09</div>
-      <h2>منتدى الكتب</h2>
+      <h3>منتدى الكتب</h3>
       <p>منتدى كتب واقتباسات</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/books-forum/" rel="noopener">https://qalabi.github.io/books-forum/</a></div>
     </article>
     <article class="site" id="s10">
       <div class="snum">10</div>
-      <h2>كابنترا</h2>
+      <h3>كابنترا</h3>
       <p>منصة مستثمرين ومؤسسين وبنوك</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/capontra-site/" rel="noopener">https://qalabi.github.io/capontra-site/</a></div>
     </article>
     <article class="site" id="s11">
       <div class="snum">11</div>
-      <h2>نتائج البوت</h2>
+      <h3>نتائج البوت</h3>
       <p>نتائج اختبار بوت التداول</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/bot-results/" rel="noopener">https://qalabi.github.io/bot-results/</a></div>
     </article>
     <article class="site" id="s12">
       <div class="snum">12</div>
-      <h2>نسيج</h2>
+      <h3>نسيج</h3>
       <p>متجر ملابس مطبوعة</p>
       <div class="surl"><b>الموقع</b><a href="https://naseej.pages.dev/" rel="noopener">https://naseej.pages.dev/</a></div>
     </article>
     <article class="site" id="s13">
       <div class="snum">13</div>
-      <h2>الكروت والمدفوعات الكندية</h2>
+      <h3>الكروت والمدفوعات الكندية</h3>
       <p>مقالات عن كروت وقروض كندا</p>
       <div class="surl"><b>الموقع</b><a href="https://qalabi.github.io/grace-period/" rel="noopener">https://qalabi.github.io/grace-period/</a></div>
     </article>
