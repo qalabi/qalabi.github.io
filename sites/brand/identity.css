@@ -16,7 +16,7 @@ body{font-family:'IBM Plex Sans Arabic','IBM Plex Sans',system-ui,-apple-system,
 .brand{gap:12px;font-size:20px;letter-spacing:-.2px}
 .brand .dot{
   width:34px;height:34px;border-radius:10px;background:var(--id-brand);
-  background-image:url('brand/mark.svg');background-size:cover;background-position:center;
+  background-image:url('mark.svg');background-size:cover;background-position:center;
   box-shadow:0 2px 6px rgba(11,107,77,.28);
 }
 .brand small{color:var(--id-ink2);font-size:11px;letter-spacing:.8px}
