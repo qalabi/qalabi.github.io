@@ -1,0 +1,16 @@
+name: ops-tick
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ping ops desk
+        run: curl -fsS --max-time 20 "https://opsdesk-det.pages.dev/api/tick?src=cron"
