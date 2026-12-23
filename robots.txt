@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://qalabi.github.io/sitemap.xml
-Sitemap: https://naseej.pages.dev/sitemap.xml
+
+Sitemap: https://qalabi.github.io/sitemap-all.xml
