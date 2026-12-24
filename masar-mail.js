@@ -87,6 +87,15 @@
 
   function start() {
     var boxes = document.querySelectorAll('#masar-mail, [data-masar-mail]');
+    if (!boxes.length) {
+      /* صفحات بتعيد رسم الفوتر بالكامل: نعمل الصندوق بنفسنا لو مش موجود */
+      if (document.documentElement.hasAttribute('data-no-masar-mail')) return;
+      var b = document.createElement('div');
+      b.id = 'masar-mail';
+      b.style.cssText = 'max-width:1100px;margin:26px auto 10px;padding:0 16px';
+      document.body.appendChild(b);
+      boxes = [b];
+    }
     Array.prototype.forEach.call(boxes, function (b) { if (!b.dataset.mmDone) { b.dataset.mmDone = '1'; mount(b); } });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
