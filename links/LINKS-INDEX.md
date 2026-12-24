@@ -1,109 +1,105 @@
 # فهرس كل المواقع — ٢٤ ديسمبر ٢٠٢٦
 
-**الصفحات:** 16,258 صفحة من خرائط المواقع، اتفحصت كلها لايف، 16,256 بيرجعوا 200.
+**16,258 صفحة** في ١٥ موقع، اتفحصت كلها لايف: **16,255** بيرجعوا 200، **1** بيرجع تحويل (308)، **2** رجّعوا 503 مؤقت.
 
-**اللينكات:** 57,915 لينك فريد، اتفحصوا كلهم مرة واحدة.
+**57,915 لينك فريد** اتفحص، كل لينك مرة واحدة: **15,221** داخلي في مواقعنا + **42,689** خارجي + **5** نص قالب جافاسكربت (مش لينك، مستبعد من العدّ).
 
-**الطريقة:** كل عنوان اتاخد من خرائط الموقع (sitemap) واتفحص بطلب HTTP واحد. اللينكات اتستخرجت من الـHTML الفعلي لكل صفحة، وكل لينك فريد اتفحص مرة واحدة. الحالات: 200 (شغال)، 301/302 (تحويل)، 404/410 (ميت)، 0 (مش واصل)، غير كده (منع بوت).
+**الميت: 204** = **65** داخلي + **139** خارجي. (كان فيه **7,306** لينك إنجليزي ميت في دليل العيادات، اتصلح النهاردة، فمش محسوب.)
 
-## الإجمالي
+**الطريقة:** كل عنوان من خرائط الموقع، طلب HTTP واحد لكل عنوان. اللينكات مستخرجة من الـHTML الفعلي، وكل لينك فريد اتفحص مرة واحدة. 200 = شغال، 301/302/308 = تحويل، 404/410 = ميت، 0 = مش واصل.
 
-| الموقع | صفحات | لينك متفحص | 200 | تحويل | ميت | مش واصل |
-|---|---|---|---|---|---|---|
-| مدقّق | 5 | 64 | 64 | 0 | 0 | 0 |
-| قطاف | 152 | 136 | 136 | 0 | 0 | 0 |
-| قالبي | 19 | 128 | 128 | 0 | 0 | 0 |
-| مدار | 2 | 33 | 33 | 0 | 0 | 0 |
-| دليل العيادات | 15,827 | 14,707 | 7,337 | 0 | 64 | 0 |
-| سور | 8 | 17 | 17 | 0 | 0 | 0 |
-| منتدى الكتب | 2 | 17 | 17 | 0 | 0 | 0 |
-| ترددات القنوات | 221 | 24 | 24 | 0 | 0 | 0 |
-| كابنترا | 1 | 21 | 21 | 0 | 0 | 0 |
-| نتائج البوت | 1 | 1 | 1 | 0 | 0 | 0 |
-| جريس-بيريود | 15 | 1 | 1 | 0 | 0 | 0 |
-| رِفقة | 1 | 3 | 1 | 0 | 2 | 0 |
-| طبقة | 1 | 7 | 7 | 0 | 0 | 0 |
-| سكينة | 2 | 20 | 18 | 2 | 0 | 0 |
-| نَسيج | 1 | 39 | 39 | 0 | 0 | 0 |
-| (لينكات خارجية) | — | 42,692 | 28,851 | 5,814 | 141 | 888 |
+## الإجمالي لكل موقع
 
-**ميت بعد استبعاد اللي اتصلح:** ٦٤ داخلي في دليل العيادات + ١٤١ خارجي على مواقع ناس تانية.
+| الموقع | صفحات | لينك داخلي | ميت |
+|---|---|---|---|
+| مدقّق · Mudaqqiq | 5 | 64 | 0 |
+| قطاف · Qataf | 152 | 136 | 0 |
+| قالبي · Qalabi | 19 | 128 | 0 |
+| مدار · Madar | 2 | 33 | 0 |
+| دليل العيادات · Clinic directory | 15,827 | 14,707 | 64 |
+| سور · Soor | 8 | 17 | 0 |
+| منتدى الكتب · Books forum | 2 | 17 | 0 |
+| ترددات القنوات · Channel frequencies | 221 | 24 | 0 |
+| كابنترا · Capontra | 1 | 21 | 0 |
+| نتائج البوت · Bot results | 1 | 1 | 0 |
+| جريس-بيريود · Grace period | 15 | 1 | 0 |
+| رِفقة · Rifqa | 1 | 1 | 0 |
+| طبقة · Tabaqa | 1 | 7 | 0 |
+| سكينة · Sakina | 2 | 1 | 0 |
+| نَسيج · Naseej | 1 | 0 | 0 |
+| **الإجمالي** | **16,258** | **15,221** | **65** |
 
-## اللينكات الميتة الحالية
+## اللينكات الميتة الداخلية (65)
 
-
-### clinic-directory-world (64)
-
-- `https://qalabi.github.io/clinic-directory-world/dental/brand/favicon.svg`
-- `https://qalabi.github.io/clinic-directory-world/dental/brand/identity.css?v=24`
-- `https://qalabi.github.io/clinic-directory-world/dental/c/AU/index.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/c/DK/index.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/AR/neuquen.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/BR/cachoeira-do-sul.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/DE/halle-saale.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/ES/la-linea-de-la-concepcion.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/ES/sant-boi-de-llobregat.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/ES/torrent.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/FR/bayonne.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/GB/bristol.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/GB/nottingham.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/GB/york.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/HU/miskolc.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/IN/bangalore.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/IN/hyderabad.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/IQ/بغداد.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/MY/petaling-jaya.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/NL/zwolle.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/NZ/hamilton.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/davao-city.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/guagua.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/imus.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/manila.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/PL/ostrow-wielkopolski.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/US/houston.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/US/mesa.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/US/san-jose.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/city/US/wayne.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/console.css?v=20`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/AR/neuquen.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/BR/cachoeira-do-sul.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/DE/halle-saale.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/ES/la-linea-de-la-concepcion.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/ES/sant-boi-de-llobregat.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/ES/torrent.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/FR/bayonne.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/GB/bristol.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/GB/nottingham.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/GB/york.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/HU/miskolc.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/IN/bangalore.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/IN/hyderabad.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/IQ/بغداد.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/MY/petaling-jaya.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/NL/zwolle.html`
 - `https://qalabi.github.io/clinic-directory-world/dental/en/city/NZ/hamilton.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/davao-city.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/guagua.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/imus.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/manila.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PL/ostrow-wielkopolski.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/houston.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/mesa.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/san-jose.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/wayne.html`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/data/index.json`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/dental.css?v=3`
-- `https://qalabi.github.io/clinic-directory-world/dental/en/dental.js?v=3`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/GB/nottingham.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/imus.html`
 - `https://qalabi.github.io/clinic-directory-world/dental/restyle.css?v=20`
-- `https://qalabi.github.io/clinic-directory-world/dental/static.css?v=20`
-- `https://qalabi.github.io/clinic-directory-world/dental/style.css?v=21`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/IQ/بغداد.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/DE/halle-saale.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/houston.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/NZ/hamilton.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/BR/cachoeira-do-sul.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/c/DK/index.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/NL/zwolle.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/DE/halle-saale.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PL/ostrow-wielkopolski.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/ES/torrent.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/US/mesa.html`
 - `https://qalabi.github.io/clinic-directory-world/en/dir-tools.js?v=5`
-
-### (مواقعنا) (1)
-
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/HU/miskolc.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/guagua.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/US/wayne.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/ES/la-linea-de-la-concepcion.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/guagua.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/davao-city.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/IN/bangalore.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/ES/sant-boi-de-llobregat.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/IN/hyderabad.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/PL/ostrow-wielkopolski.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/ES/torrent.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/GB/york.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/GB/bristol.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/BR/cachoeira-do-sul.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/brand/identity.css?v=24`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/dental.css?v=3`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/data/index.json`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/GB/nottingham.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/ES/la-linea-de-la-concepcion.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/US/san-jose.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/manila.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/san-jose.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/FR/bayonne.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/NL/zwolle.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/mesa.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/AR/neuquen.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/dental.js?v=3`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/IN/hyderabad.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/US/wayne.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/style.css?v=21`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/MY/petaling-jaya.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/PH/davao-city.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/brand/favicon.svg`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/AR/neuquen.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/GB/bristol.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/HU/miskolc.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/GB/york.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/IQ/بغداد.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/imus.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/FR/bayonne.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/IN/bangalore.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/c/AU/index.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/MY/petaling-jaya.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/PH/manila.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/console.css?v=20`
+- `https://qalabi.github.io/clinic-directory-world/dental/city/US/houston.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/en/city/ES/sant-boi-de-llobregat.html`
+- `https://qalabi.github.io/clinic-directory-world/dental/static.css?v=20`
 - `https://qalabi.github.io/bscdentalstudio.com`
 
-### (خارجي) (136)
+## اللينكات الميتة الخارجية (139)
+
+مواقع مش بتاعتنا، عيادات ومؤسسات قفلت صفحاتها.
 
 - `http://aplauz.pl/dental_`
 - `http://hospitals.tanta.edu.eg/index.php?lang=en`
@@ -113,8 +109,8 @@
 - `http://www.covertand.nl/praktijken/dijkcentrum/`
 - `http://www.covertand.nl/praktijken/jcbod/`
 - `http://www.foghazplussz.hu/hu/`
-- `http://www.imc.org.eg/IMC_R/HomePage.aspx`
 - `http://www.infoaco.com/`
+- `http://www.imc.org.eg/IMC_R/HomePage.aspx`
 - `http://www.keepsmiling.ca/index.php/locations/milton-office`
 - `http://www.kznhealth.gov.za/gjcrookeshospital.htm`
 - `http://www.kznhealth.gov.za/itshelejubahospital.htm`
@@ -152,8 +148,8 @@
 - `https://dr-garmyan-yawar.business.site`
 - `https://dr-ileva.business.site/`
 - `https://dr-sara-danki.business.site/`
-- `https://dr-sebastien-moiteaux.chirurgiens-dentistes.fr/`
 - `https://dr-spasova.business.site/`
+- `https://dr-sebastien-moiteaux.chirurgiens-dentistes.fr/`
 - `https://dr-stelea-sabina.business.site/`
 - `https://dra-eliana-campos-cirurgia-dentista-em.negocio.site/`
 - `https://ev-dent-sofia.business.site/`
@@ -171,13 +167,13 @@
 - `https://newsmileclinic.ru/`
 - `https://nobelsanteplus.fr/nos-centres/centre-dentaire-paris-14-alesia/`
 - `https://odontoclinic.com.br/unidades/sao-paulo/cidade-sao-paulo/santo-amaro/`
-- `https://odsolidaria.org/clinicas-solidarias/os_granollers/`
 - `https://odsolidaria.org/gl/clinicas-solidarias/clinica-os-a-coruna/`
+- `https://odsolidaria.org/clinicas-solidarias/os_granollers/`
 - `https://ovmstudios.in/server/ddsmiles/index.html`
 - `https://pe-odontoiatria.business.site/`
 - `https://selarl-cabinet-dentaire-du-manoir.chirurgiens-dentistes.fr/Cabinet.aspx`
-- `https://stjameshospital.com/burmarrad/`
 - `https://stjameshospital.com/sliema/`
+- `https://stjameshospital.com/burmarrad/`
 - `https://stomatologia-3-pokolen-elwira-podwojska-katarzyna.business.site/`
 - `https://studio-dentistico-dottssa-crivellari-cinzia.business.site/`
 - `https://studiodentisticogp.it/https://studiodentisticogp.it/`
@@ -199,41 +195,44 @@
 - `https://www.catalano.es/clinica/catalano-puertollano`
 - `https://www.centraldentalcare.co.uk/kenton/`
 - `https://www.centraldentalcare.co.uk/wembley/`
-- `https://www.centres-medident.com/centre-dentaire-montrouge`
 - `https://www.centrieticadentale.it/centri-etica-dentale/pescara/`
+- `https://www.centres-medident.com/centre-dentaire-montrouge`
 - `https://www.chaseriverdental.com`
 - `https://www.cisss-bsl.gouv.qc.ca/par-site/19/hopital-de-matane`
 - `https://www.contactodentalcity.com/`
 - `https://www.dentalplaceclinic.com/`
 - `https://www.dentamedic.de/zahnarzt-praxis-bad-neustadt/zahnarztoralchirurg-kieferorthopaede-neustadt-mellrichstadt/zahnarzt-klinikum-neustadt/`
 - `https://www.dentisterousselcabinetdentairedescollineswavre.be/`
-- `https://www.dha.gov.ae/en/LatifaHospital/Pages/AboutLatifaHospital.aspx`
 - `https://www.dha.gov.ae/en/RashidHospital/Pages/AboutRashidHospital.aspx`
+- `https://www.dha.gov.ae/en/LatifaHospital/Pages/AboutLatifaHospital.aspx`
 - `https://www.digoin.fr/sante-pratique.html`
-- `https://www.dorsethealthcare.nhs.uk/patients-and-visitors/our-services-hospitals/community-hospitals/alderney-hospital-poole`
 - `https://www.dorsethealthcare.nhs.uk/patients-and-visitors/our-services-hospitals/community-hospitals/blandford-community-hospital`
 - `https://www.dorsethealthcare.nhs.uk/patients-and-visitors/our-services-hospitals/community-hospitals/bridport-community-hospital`
+- `https://www.dorsethealthcare.nhs.uk/patients-and-visitors/our-services-hospitals/community-hospitals/alderney-hospital-poole`
 - `https://www.facebook.com/pages/CMI-Dr-Maghear-Andrei-Stefan`
 - `https://www.farmaciecomunalipisa.it/?page_id=657`
 - `https://www.gabinetydentes.pl/`
 - `https://www.hospitalmanises.es/centros/centro-especialidades-aldaia-jose-ma-sancho/`
 - `https://www.hse.ie/eng/services/list/2/primarycare/pcteams/dublinnorthcitypcts/summerhillpct/`
 - `https://www.mackenziehealth.ca/en/landing-page.aspx`
+- `https://www.mackenziehealth.ca/en/landing-page.aspx`
+- `https://www.mitrakeluarga.com/bekasi-timur/menu-fasilitas-rs`
 - `https://www.mitrakeluarga.com/bekasi-timur/menu-fasilitas-rs`
 - `https://www.naturalsmiles.co.uk/index.php`
+- `https://www.naturalsmiles.co.uk/index.php`
 - `https://www.nhs.uk/services/dentist/newsome-dental-practice/V003309`
-- `https://www.openstreetmap.org/${esc(it.id)}`
+- `https://www.nhs.uk/services/dentist/newsome-dental-practice/V003309`
 - `https://www.orthocenter.nl/onze-orthodontiepraktijken/utrecht-oudenoord/`
 - `https://www.pavillon-mutualite.com/27-services-et-soins/16-centre-dentaire-gallieni.html`
 - `https://www.pavillon-mutualite.com/27-services-et-soins/30-centre-de-sante-vital-carles.html`
 - `https://www.perfekt-smile.de/dental-labor`
 - `https://www.sanisidro.gob.ar/caps`
-- `https://www.seha.ae/alain/English/Pages/default.aspx`
 - `https://www.seha.ae/corniche/English/Pages/default.aspx`
-- `https://www.spitalulmavromati.ro/?page_id=828`
-- `https://www.st-peter-ording.de/poi/zahnarzt-dr-rita-mahrt`
+- `https://www.seha.ae/alain/English/Pages/default.aspx`
 - `https://www.statemamondzorg.nl/`
+- `https://www.st-peter-ording.de/poi/zahnarzt-dr-rita-mahrt`
 - `https://www.stomatologia-ochota.pl/`
+- `https://www.spitalulmavromati.ro/?page_id=828`
 - `https://www.studiodentisticoreggioemilia.com/contatti/`
 - `https://www.vitaldent.com/pagina_clinica.jsp?codigoClinica=497608`
 - `https://www.vitaldent.com/pagina_clinica.jsp?codigoClinica=497633`
@@ -16569,7 +16568,7 @@
 | الصفحة | الحالة |
 |---|---|
 | `/` | 200 |
-| `/product.html` | 200 |
+| `/product.html` | 200 (تحويل) |
 
 ### نَسيج — 1 صفحة
 
