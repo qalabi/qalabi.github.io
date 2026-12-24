@@ -44,10 +44,31 @@
     });
   }
 
+
+  var CSS = '.mm-wrap{max-width:560px;margin:0 auto;font:400 15px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#1b1b1b;text-align:start}'
+    + '.mm-lab{display:block;font-weight:600;font-size:13px;margin:0 0 6px}'
+    + '.mm-row{display:flex;gap:8px;flex-wrap:wrap}'
+    + '.mm-in{flex:1 1 220px;min-width:0;padding:10px 12px;border:1px solid #cfd3d8;border-radius:10px;font:inherit;background:#fff;color:inherit}'
+    + '.mm-in:focus{outline:2px solid #0f5f4a;outline-offset:1px}'
+    + '.mm-btn{padding:10px 16px;border:0;border-radius:10px;background:#0f5f4a;color:#fff;font:600 14px/1 inherit;cursor:pointer}'
+    + '.mm-btn:disabled{opacity:.6;cursor:default}'
+    + '.mm-note{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:#6b7280}'
+    + '.mm-msg{margin:8px 0 0;font-size:13px;font-weight:600;color:#0f5f4a}'
+    + '.mm-line{margin:14px 0 0;font-size:13px}'
+    + '.mm-line a{color:#0f5f4a;text-decoration:none;font-weight:600}'
+    + '.mm-line a:hover{text-decoration:underline}';
+  function css() {
+    if (document.getElementById('mm-css')) return;
+    var st = document.createElement('style');
+    st.id = 'mm-css'; st.textContent = CSS;
+    document.head.appendChild(st);
+  }
+
   function mount(box) {
+    css();
     var L = T[lang()], done = false;
     box.innerHTML =
-      '<form class="mm-form" novalidate>' +
+      '<div class="mm-wrap"><form class="mm-form" novalidate>' +
         '<label class="mm-lab" for="mm-email">' + esc(L.label) + '</label>' +
         '<div class="mm-row">' +
           '<input id="mm-email" class="mm-in" type="email" inputmode="email" autocomplete="email" placeholder="' + esc(L.ph) + '" aria-label="' + esc(L.label) + '">' +
@@ -56,7 +77,7 @@
         '<p class="mm-note">' + esc(L.note) + '</p>' +
         '<p class="mm-msg" role="status" hidden></p>' +
       '</form>' +
-      '<p class="mm-line"><a href="' + PORTAL + '">' + esc(L.line) + '</a></p>';
+      '<p class="mm-line"><a href="' + PORTAL + '">' + esc(L.line) + '</a></p></div>';
 
     var f = box.querySelector('.mm-form');
     var input = box.querySelector('.mm-in');
