@@ -49,3 +49,13 @@ One test account on the shared Supabase project `looepytttvyowhtenmnp` (used by 
 - Password: stored in the Vault as `Wazaef test account (demo)`. Never write it in a file or a commit.
 - Created through the jobs-site sign-up form, then signed in on capontra with the same credentials (same project, so one account works on both). Both screenshots: `/downloads/cloud-browser-20261224-111321.png` (jobs) and `/downloads/cloud-browser-20261224-111416.png` (capontra).
 - The sign-up form requires a mobile number; this account has a placeholder `0000000000`. Do not use it for anything that would contact a real person.
+
+## Deploying sakina and naseej without a token (2026-12-24)
+
+Cloudflare Pages dashboard upload works from the browser without an API token, but the upload inputs need files that exist on the browser's machine, which ours do not. The working method:
+
+1. Open `dash.cloudflare.com` -> Workers & Pages -> the project -> **Create deployment**.
+2. In the page's JS context, fetch the repo tree from the GitHub API, fetch every file from `raw.githubusercontent.com` **with a cache-busting query** (raw caches for a few minutes and will otherwise ship the previous commit), build a store-only ZIP in the page, and assign it to the `.zip` file input through `DataTransfer`.
+3. Click **Save and deploy** (environment: Production).
+
+Both sites were deployed this way on 2026-12-24 and verified live.
