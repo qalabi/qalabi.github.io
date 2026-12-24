@@ -16,9 +16,9 @@ Last updated: 2026-12-24 (Cairo). Keep this file short and true. Update the date
 |---|---|---|
 | clinic-directory-world | `en/app.js` was a full copy of `app.js`; now both read shared `strings.js` (commit 73b51427). Facility-page keys live only in `strings.js`. | fixed, was highest |
 | masar | `DICT` in `app.js`: 79 keys, each `{en, ar}`. Zero missing. | low |
-| jobs-site | dictionary in `app.js`: 192 ar / 210 en, 2 keys missing in en (`less_text`, `more_text`). | low |
+| jobs-site | dictionary in `app.js`: 192 ar / 210 en. The two missing English labels (`more_text`, `less_text`) were added on 2026-12-24 (commit b8511e4). | low |
 | capontra-site | `i18n.js`, keys are the Arabic UI strings, missing key falls back to Arabic. Coverage went 53% -> 92% on 2026-12-24 (commit d8927b9, 46 strings added). 9 remaining are dynamic fragments, not keys. | medium |
-| hisn | `i18n.js` holds an `EN` map over Arabic HTML. | medium, not yet measured |
+| hisn | `i18n.js` holds an `EN` map over Arabic HTML; elements carry `data-t` keys. Measured 2026-12-24 on index/system/benchmark/assess: **0% Arabic left** in visible text (only the language-switcher label stays Arabic). | low |
 | channel-frequencies | separate `en.html` (15 KB, 12 links) next to `index.html` (472 KB, 34 links). English is a summary, not parity. | highest content gap |
 | rifqa, bot-results, grace-period | single page | low |
 
@@ -39,8 +39,6 @@ Snapshots taken and **rollback-tested**: sakina `d5b012f` (17 files, 17/17 sha25
 ## Open work (2026-12-24)
 
 1. channel-frequencies: English home page must cover the same sections as the Arabic one. Satellite detail pages in English are deferred by decision.
-2. jobs-site: two missing English keys.
-3. hisn: English coverage not measured yet.
 4. Search Console: 6 sites still unindexed; daily indexing quota resets, retry scheduled 2026-12-25 10:30 Cairo.
 
 ## Shared test account (created 2026-12-24)
