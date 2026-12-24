@@ -4,7 +4,7 @@
 (function () {
   var SB = 'https://looepytttvyowhtenmnp.supabase.co';
   var KEY = 'sb_publishable_plh7kOsXIUyhygzfOLwrGA_udznt6Df';
-  var PORTAL = 'https://qalabi.github.io/masar/';
+  var PORTAL = 'https://qalabi.github.io/masar/account.html';
 
   var T = {
     ar: {
