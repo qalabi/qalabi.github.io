@@ -42,3 +42,12 @@ Snapshots taken and **rollback-tested**: sakina `d5b012f` (17 files, 17/17 sha25
 2. jobs-site: two missing English keys.
 3. hisn: English coverage not measured yet.
 4. Search Console: 6 sites still unindexed; daily indexing quota resets, retry scheduled 2026-12-25 10:30 Cairo.
+
+## Shared test account (created 2026-12-24)
+
+One test account on the shared Supabase project `looepytttvyowhtenmnp` (used by jobs-site, capontra, hisn, invoice-check):
+
+- Email: `dxm9611+masar-test@gmail.com`
+- Password: stored in the Vault as `Wazaef test account (demo)`. Never write it in a file or a commit.
+- Created through the jobs-site sign-up form, then signed in on capontra with the same credentials (same project, so one account works on both). Both screenshots: `/downloads/cloud-browser-20261224-111321.png` (jobs) and `/downloads/cloud-browser-20261224-111416.png` (capontra).
+- The sign-up form requires a mobile number; this account has a placeholder `0000000000`. Do not use it for anything that would contact a real person.
