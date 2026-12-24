@@ -30,7 +30,11 @@ Rule that follows from this: a feature added to the Arabic side does not reach E
 
 Official deploy method for both: manual upload with `wrangler pages deploy site/` using the Cloudflare API token from the vault.
 
-Before any upload: commit a snapshot of the **published** files to `sakina-snapshots` (or `_snapshots/YYYY-MM-DD/` inside the site repo) with a commit message giving the date and what changed. Rolling back must be a checkout, never a rewrite.
+Where the source lives: **sakina** is the repo `qalabi/sakina` (published files are under `site/`). **naseej has no repo of its own** - its source is in the repo `qalabi/store`, so that is where naseej snapshots and docs go. Looking for a repo called `naseej` wastes time; there is none.
+
+Before any upload: commit a snapshot of the **published** files to `_snapshots/YYYY-MM-DD/` inside the site repo, with a `MANIFEST.txt` giving HTTP status, byte size and a short sha256 per file, and a commit message with the date and what changed. Rolling back must be a checkout, never a rewrite.
+
+Snapshots taken and **rollback-tested**: sakina `d5b012f` (17 files, 17/17 sha256 matched on checkout), naseej `716c211` in `qalabi/store` (5 files).
 
 ## Open work (2026-12-24)
 
