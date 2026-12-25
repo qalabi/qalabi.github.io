@@ -64,9 +64,9 @@
     document.head.appendChild(st);
   }
 
-  function mount(box) {
+  function mount(box, forceLang) {
     css();
-    var L = T[lang()], done = false;
+    var L = T[forceLang || lang()], done = false;
     box.innerHTML =
       '<div class="mm-wrap"><form class="mm-form" novalidate>' +
         '<label class="mm-lab" for="mm-email">' + esc(L.label) + '</label>' +
@@ -108,12 +108,13 @@
 
   /* إعادة الرسم عند تبديل اللغة من صفحة فيها زرار لغة.
      الصفحات اللي مش بتنادي الدالة دي بتشتغل زي ما هي بالحرف (توافق للخلف). */
-  window.__qmailRender = function () {
+  window.__qmailRender = function (forceLang) {
+    var want = (forceLang === 'en' || forceLang === 'ar') ? forceLang : null;
     var boxes = document.querySelectorAll('#masar-mail, [data-masar-mail]');
     Array.prototype.forEach.call(boxes, function (b) {
       b.dataset.mmDone = '';
       b.innerHTML = '';
-      mount(b);
+      mount(b, want);
       b.dataset.mmDone = '1';
     });
     return boxes.length;
