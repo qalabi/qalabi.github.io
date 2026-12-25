@@ -106,6 +106,19 @@
     });
   }
 
+  /* إعادة الرسم عند تبديل اللغة من صفحة فيها زرار لغة.
+     الصفحات اللي مش بتنادي الدالة دي بتشتغل زي ما هي بالحرف (توافق للخلف). */
+  window.__qmailRender = function () {
+    var boxes = document.querySelectorAll('#masar-mail, [data-masar-mail]');
+    Array.prototype.forEach.call(boxes, function (b) {
+      b.dataset.mmDone = '';
+      b.innerHTML = '';
+      mount(b);
+      b.dataset.mmDone = '1';
+    });
+    return boxes.length;
+  };
+
   function start() {
     var boxes = document.querySelectorAll('#masar-mail, [data-masar-mail]');
     if (!boxes.length) {
