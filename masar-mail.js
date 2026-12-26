@@ -49,14 +49,16 @@
     try { if (window.QB_LANG) c = window.QB_LANG; } catch (e) {}
     if (!c) { try { c = new URLSearchParams(location.search).get('lang'); } catch (e) {} }
     if (!c) {
-      for (var i = 0; i < KEYS.length && !c; i++) {
-        try { c = localStorage.getItem(KEYS[i]); } catch (e) {}
-      }
-    }
-    if (!c) {
       var h = document.documentElement;
       c = h.getAttribute('lang') || h.getAttribute('data-lang') ||
           (document.body && document.body.getAttribute('data-lang'));
+    }
+    /* آخر حل: مفاتيح تخزين الصفحة — بعد سمة lang عشان مفاتيح المواقع
+       بتتشارك على نفس الدومين وممكن تجيب لغة موقع تاني. */
+    if (!c) {
+      for (var i = 0; i < KEYS.length && !c; i++) {
+        try { c = localStorage.getItem(KEYS[i]); } catch (e) {}
+      }
     }
     c = String(c || '').toLowerCase().slice(0, 2);
     return T[c] ? c : 'ar';
