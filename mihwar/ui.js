@@ -212,7 +212,7 @@ function horizonHTML() {
   const chips = Object.keys(odds).map((type) => {
     const pct = parts[type];
     const done = guessed === type ? ' done' : '';
-    return `<button class="odds-btn${done}" data-act="forecast" data-type="${type}" title="${ar(pool[type])} من ${ar(total)} بطاقة" ${canGuess ? '' : 'disabled'}>${E.EVENT_NAMES[type]} ${ar(pct)}%</button>`;
+    return `<button class="odds-btn${done}" data-act="forecast" data-type="${type}" title="${ar(pool[type])} من ${ar(total)} بطاقة" ${canGuess ? '' : 'disabled'}>${E.EVENT_NAMES[type]} <span dir="ltr">${ar(pct)}%</span></button>`;
   }).join('');
   return `<div class="card">
     <h3>الأفق · ثلاث بطاقات قادمة</h3>
