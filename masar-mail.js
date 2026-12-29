@@ -12,7 +12,7 @@
       label: 'بريدك الإلكتروني',
       ph: 'name@example.com',
       btn: 'أضفني للقائمة',
-      note: 'بريد واحد بس، وبنبعت لما يكون فيه حاجة تستاهل. تقدر تطلب إزالة بريدك في أي وقت.',
+      note: 'سيب بريدك وهنبلّغك أول ما يبقى فيه جديد.',
       ok: 'وصلنا بريدك. شكرًا.',
       bad: 'اكتب بريد صحيح.',
       err: 'تعذّر الإرسال. جرّب تاني.',
@@ -23,22 +23,22 @@
       label: 'Your email',
       ph: 'name@example.com',
       btn: 'Add me to the list',
-      note: 'One email, sent only when there is something worth sending. You can ask to be removed at any time.',
+      note: 'Leave your email and we'll let you know as soon as there's something new.',
       ok: 'Got it. Thank you.',
       bad: 'Enter a valid email.',
       err: 'Could not send. Try again.',
       sending: 'Sending…'
     },
-    fr: {"line": "Du groupe Masar — un seul compte sur tous ses sites", "label": "Votre e-mail", "btn": "Ajoutez-moi à la liste", "note": "Un seul e-mail, envoyé uniquement quand il y a quelque chose qui vaut la peine. Vous pouvez demander à être retiré à tout moment.", "ok": "C’est noté. Merci.", "bad": "Entrez un e-mail valide.", "err": "Envoi impossible. Réessayez.", "sending": "Envoi…", "ph": "name@example.com"},
-    es: {"line": "Del grupo Masar — una sola cuenta en todos sus sitios", "label": "Tu correo electrónico", "btn": "Añádeme a la lista", "note": "Un solo correo, y solo se envía cuando hay algo que merece la pena. Puedes pedir que te quiten cuando quieras.", "ok": "Recibido. Gracias.", "bad": "Escribe un correo válido.", "err": "No se pudo enviar. Inténtalo de nuevo.", "sending": "Enviando…", "ph": "name@example.com"},
-    de: {"line": "Von der Masar-Gruppe — ein Konto für alle ihre Seiten", "label": "Ihre E-Mail-Adresse", "btn": "Zu der Liste hinzufügen", "note": "Eine einzige E-Mail, und nur wenn es etwas gibt, das sich lohnt. Sie können jederzeit darum bitten, entfernt zu werden.", "ok": "Erhalten. Danke.", "bad": "Geben Sie eine gültige E-Mail-Adresse ein.", "err": "Senden fehlgeschlagen. Versuchen Sie es erneut.", "sending": "Wird gesendet…", "ph": "name@example.com"},
-    pt: {"line": "Do grupo Masar — uma só conta em todos os seus sites", "label": "Seu e-mail", "btn": "Adicionar-me à lista", "note": "Um só e-mail, enviado apenas quando houver algo que valha a pena. Pode pedir para ser removido a qualquer momento.", "ok": "Recebido. Obrigado.", "bad": "Escreva um e-mail válido.", "err": "Não foi possível enviar. Tente de novo.", "sending": "A enviar…", "ph": "name@example.com"},
-    ru: {"line": "От группы Masar — один аккаунт на всех её сайтах", "label": "Ваш адрес электронной почты", "btn": "Добавить меня в список", "note": "Одно письмо, и только когда есть что-то стоящее. Вы можете в любой момент попросить удалить адрес.", "ok": "Получено. Спасибо.", "bad": "Введите правильный адрес.", "err": "Не удалось отправить. Попробуйте снова.", "sending": "Отправка…", "ph": "name@example.com"},
-    zh: {"line": "来自 Masar 集团 — 一个账号贯通其所有站点", "label": "您的邮箱", "btn": "把我加入名单", "note": "只发一封邮件，而且只在有值得一读的内容时才发。您随时可以要求移除。", "ok": "已收到。谢谢。", "bad": "请填写有效的邮箱。", "err": "发送失败，请再试一次。", "sending": "发送中…", "ph": "name@example.com"},
-    hi: {"line": "Masar समूह की ओर से — उसकी सभी साइटों पर एक ही खाता", "label": "आपका ईमेल", "btn": "मुझे सूची में जोड़ें", "note": "सिर्फ़ एक ईमेल, और तभी जब कुछ ऐसा हो जो पढ़ने लायक हो। आप कभी भी हटाने के लिए कह सकते हैं।", "ok": "मिल गया। धन्यवाद।", "bad": "सही ईमेल लिखें।", "err": "भेजा नहीं जा सका। फिर कोशिश करें।", "sending": "भेजा जा रहा है…", "ph": "name@example.com"},
-    id: {"line": "Dari grup Masar — satu akun di semua situsnya", "label": "Email Anda", "btn": "Tambahkan saya ke daftar", "note": "Satu email saja, dan hanya dikirim kalau ada sesuatu yang layak. Anda bisa minta dikeluarkan kapan saja.", "ok": "Diterima. Terima kasih.", "bad": "Tulis email yang benar.", "err": "Gagal mengirim. Coba lagi.", "sending": "Mengirim…", "ph": "name@example.com"},
-    tr: {"line": "Masar grubundan — tüm sitelerinde tek hesap", "label": "E-posta adresiniz", "btn": "Beni listeye ekle", "note": "Tek bir e-posta, yalnızca değerli bir şey olduğunda gönderilir. İstediğiniz zaman çıkarılmayı talep edebilirsiniz.", "ok": "Alındı. Teşekkürler.", "bad": "Geçerli bir e-posta yazın.", "err": "Gönderilemedi. Tekrar deneyin.", "sending": "Gönderiliyor…", "ph": "name@example.com"},
-    ur: {"line": "Masar گروپ کی جانب سے — اس کی تمام سائٹوں پر ایک ہی اکاؤنٹ", "label": "آپ کا ای میل", "btn": "مجھے فہرست میں شامل کریں", "note": "صرف ایک ای میل، اور وہ بھی تب جب کوئی قابلِ قدر چیز ہو۔ آپ کسی بھی وقت ہٹانے کی درخواست کر سکتے ہیں۔", "ok": "مل گیا۔ شکریہ۔", "bad": "درست ای میل لکھیں۔", "err": "بھیجا نہیں جا سکا۔ دوبارہ کوشش کریں۔", "sending": "بھیجا جا رہا ہے…", "ph": "name@example.com"}
+    fr: {"line": "Du groupe Masar — un seul compte sur tous ses sites", "label": "Votre e-mail", "btn": "Ajoutez-moi à la liste", "note": "Laissez votre e-mail et nous vous préviendrons dès qu'il y aura du nouveau.", "ok": "C’est noté. Merci.", "bad": "Entrez un e-mail valide.", "err": "Envoi impossible. Réessayez.", "sending": "Envoi…", "ph": "name@example.com"},
+    es: {"line": "Del grupo Masar — una sola cuenta en todos sus sitios", "label": "Tu correo electrónico", "btn": "Añádeme a la lista", "note": "Deja tu correo y te avisamos en cuanto haya algo nuevo.", "ok": "Recibido. Gracias.", "bad": "Escribe un correo válido.", "err": "No se pudo enviar. Inténtalo de nuevo.", "sending": "Enviando…", "ph": "name@example.com"},
+    de: {"line": "Von der Masar-Gruppe — ein Konto für alle ihre Seiten", "label": "Ihre E-Mail-Adresse", "btn": "Zu der Liste hinzufügen", "note": "Lassen Sie Ihre E-Mail-Adresse da, und wir melden uns, sobald es etwas Neues gibt.", "ok": "Erhalten. Danke.", "bad": "Geben Sie eine gültige E-Mail-Adresse ein.", "err": "Senden fehlgeschlagen. Versuchen Sie es erneut.", "sending": "Wird gesendet…", "ph": "name@example.com"},
+    pt: {"line": "Do grupo Masar — uma só conta em todos os seus sites", "label": "Seu e-mail", "btn": "Adicionar-me à lista", "note": "Deixe o seu e-mail e avisamos assim que houver novidades.", "ok": "Recebido. Obrigado.", "bad": "Escreva um e-mail válido.", "err": "Não foi possível enviar. Tente de novo.", "sending": "A enviar…", "ph": "name@example.com"},
+    ru: {"line": "От группы Masar — один аккаунт на всех её сайтах", "label": "Ваш адрес электронной почты", "btn": "Добавить меня в список", "note": "Оставьте адрес — напишем, как только появится что-то новое.", "ok": "Получено. Спасибо.", "bad": "Введите правильный адрес.", "err": "Не удалось отправить. Попробуйте снова.", "sending": "Отправка…", "ph": "name@example.com"},
+    zh: {"line": "来自 Masar 集团 — 一个账号贯通其所有站点", "label": "您的邮箱", "btn": "把我加入名单", "note": "留下邮箱，一有新内容我们就通知你。", "ok": "已收到。谢谢。", "bad": "请填写有效的邮箱。", "err": "发送失败，请再试一次。", "sending": "发送中…", "ph": "name@example.com"},
+    hi: {"line": "Masar समूह की ओर से — उसकी सभी साइटों पर एक ही खाता", "label": "आपका ईमेल", "btn": "मुझे सूची में जोड़ें", "note": "अपना ईमेल छोड़ें, कुछ नया होते ही हम बताएँगे।", "ok": "मिल गया। धन्यवाद।", "bad": "सही ईमेल लिखें।", "err": "भेजा नहीं जा सका। फिर कोशिश करें।", "sending": "भेजा जा रहा है…", "ph": "name@example.com"},
+    id: {"line": "Dari grup Masar — satu akun di semua situsnya", "label": "Email Anda", "btn": "Tambahkan saya ke daftar", "note": "Tinggalkan email Anda, kami kabari begitu ada yang baru.", "ok": "Diterima. Terima kasih.", "bad": "Tulis email yang benar.", "err": "Gagal mengirim. Coba lagi.", "sending": "Mengirim…", "ph": "name@example.com"},
+    tr: {"line": "Masar grubundan — tüm sitelerinde tek hesap", "label": "E-posta adresiniz", "btn": "Beni listeye ekle", "note": "E-postanızı bırakın, yeni bir şey olduğunda haber verelim.", "ok": "Alındı. Teşekkürler.", "bad": "Geçerli bir e-posta yazın.", "err": "Gönderilemedi. Tekrar deneyin.", "sending": "Gönderiliyor…", "ph": "name@example.com"},
+    ur: {"line": "Masar گروپ کی جانب سے — اس کی تمام سائٹوں پر ایک ہی اکاؤنٹ", "label": "آپ کا ای میل", "btn": "مجھے فہرست میں شامل کریں", "note": "اپنا ای میل چھوڑ دیں، کچھ نیا ہوتے ہی ہم بتا دیں گے۔", "ok": "مل گیا۔ شکریہ۔", "bad": "درست ای میل لکھیں۔", "err": "بھیجا نہیں جا سکا۔ دوبارہ کوشش کریں۔", "sending": "بھیجا جا رہا ہے…", "ph": "name@example.com"}
   };
 
   /* لغة الصندوق = لغة الصفحة، من نفس المصادر اللي الصفحة بتقرأ منها.
