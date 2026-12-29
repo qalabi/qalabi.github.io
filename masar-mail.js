@@ -23,7 +23,7 @@
       label: 'Your email',
       ph: 'name@example.com',
       btn: 'Add me to the list',
-      note: 'Leave your email and we'll let you know as soon as there's something new.',
+      note: "Leave your email and we'll let you know as soon as there's something new.",
       ok: 'Got it. Thank you.',
       bad: 'Enter a valid email.',
       err: 'Could not send. Try again.',
