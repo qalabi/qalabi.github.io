@@ -37,6 +37,8 @@ if (!html.includes(START)) {
 } else {
   html = html.replace(new RegExp(`${START}[\\s\\S]*?${END}`), block);
 }
+/* العدّاد في الهيدر يتولّد من المانيفست، مش مكتوب بالإيد */
+html = html.replace(/<span class="kicker">[^<]*<\/span>/, `<span class="kicker">${sites.length} موقعاً شغّالاً · فهرس واحد</span>`);
 writeFileSync('index.html', html);
 
 /* فحص: كل رابط في المانيفست لازم يرد ٢٠٠، وكل اسم مكرر يبقى خطأ */
