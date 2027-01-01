@@ -1,0 +1,102 @@
+[
+ {
+  "name": "مدقق",
+  "desc": "فحص الفواتير والملفات، وفيه ٨ أوضاع تحليل",
+  "url": "https://qalabi.github.io/invoice-check/"
+ },
+ {
+  "name": "قطاف",
+  "desc": "وظائف من كل العالم بإعلان كامل: وصف وشركة ومكان وراتب، ولينك تقديم على صاحب العمل.",
+  "url": "https://qalabi.github.io/jobs-site/"
+ },
+ {
+  "name": "قالبي",
+  "desc": "قوالب مواقع عربية جاهزة",
+  "url": "https://qalabi.github.io/qalabi/"
+ },
+ {
+  "name": "مسار",
+  "desc": "نظام إدارة لمؤسسة واحدة",
+  "url": "https://qalabi.github.io/masar/"
+ },
+ {
+  "name": "العيادات العالمي",
+  "desc": "دليل مستشفيات وعيادات من كل العالم",
+  "url": "https://qalabi.github.io/clinic-directory-world/"
+ },
+ {
+  "name": "حصن",
+  "desc": "أنظمة حماية حسب نوعك",
+  "url": "https://qalabi.github.io/hisn/"
+ },
+ {
+  "name": "سكينة",
+  "desc": "متجر منتجات إسلامية (كتالوج)",
+  "url": "https://sakina-7ur.pages.dev/"
+ },
+ {
+  "name": "تردد",
+  "desc": "ترددات القنوات الفضائية",
+  "url": "https://qalabi.github.io/channel-frequencies/"
+ },
+ {
+  "name": "منتدى الكتب",
+  "desc": "منتدى كتب واقتباسات",
+  "url": "https://qalabi.github.io/books-forum/"
+ },
+ {
+  "name": "كابنترا",
+  "desc": "منصة مستثمرين ومؤسسين وبنوك",
+  "url": "https://qalabi.github.io/capontra-site/"
+ },
+ {
+  "name": "نسيج",
+  "desc": "متجر ملابس مطبوعة",
+  "url": "https://naseej.pages.dev/"
+ },
+ {
+  "name": "الكروت والمدفوعات الكندية",
+  "desc": "مقالات عن كروت وقروض كندا",
+  "url": "https://qalabi.github.io/grace-period/"
+ },
+ {
+  "name": "رِفقة",
+  "desc": "أقرب المطاعم حواليك وطريقة تواصل كل مطعم المعلنة",
+  "url": "https://qalabi.github.io/rifqa/"
+ },
+ {
+  "name": "طبقة",
+  "desc": "أخبار الويب ٣ بمصادرها وتواريخها",
+  "url": "https://qalabi.github.io/tabaqa/"
+ },
+ {
+  "name": "مِحمل",
+  "desc": "مِحمل — بيللي وسيور بأرقام قطع أصلية.",
+  "url": "https://mihmal.pages.dev/"
+ },
+ {
+  "name": "خيط",
+  "desc": "خيط: ألغاز للمحققين الصغار.",
+  "url": "https://khayt.pages.dev/"
+ },
+ {
+  "name": "موجز",
+  "desc": "موجز — محتوى مختصر وواضح.",
+  "url": "https://mujaz.pages.dev/"
+ },
+ {
+  "name": "حروفي الأولى",
+  "desc": "مسار من خمسة دروس لتأسيس طفلك في الحروف الإنجليزية.",
+  "url": "https://qalabi.github.io/horoofi/"
+ },
+ {
+  "name": "SpareSignal",
+  "desc": "SpareSignal — هل هذه القطعة لسه بتتصنع؟",
+  "url": "https://qalabi.github.io/sparesignal/"
+ },
+ {
+  "name": "نتائج البوت",
+  "desc": "نتائج البوت: اختبار ودفتر ورقي حي.",
+  "url": "https://qalabi.github.io/bot-results/"
+ }
+]
