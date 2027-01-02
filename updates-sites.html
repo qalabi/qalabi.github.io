@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>دليل مواقعي الكامل — كل حاجة اتعملت من أول يوم</title>
+<title>دليل مواقعي الكامل — كل ما تم من أول يوم</title>
 <style>
 body{font-family:"Noto Kufi Arabic",sans-serif;margin:0;background:#f7f6f3;color:#1c1e22;line-height:1.9;font-size:15px}
 .wrap{max-width:680px;margin:auto;padding:20px 14px 60px}
@@ -26,60 +26,60 @@ th{background:#eeece6}
 .live{background:#dff0e2;color:#1c6b2e}.notlive{background:#e4e9f5;color:#2a4a8a}.dead{background:#fbe3e3;color:#9b2323}.aband{background:#f0ece2;color:#7a6a2f}
 @media print{body{background:#fff}.wrap{padding:0}h2{break-after:avoid}.card{break-inside:avoid}}
 </style>
-<meta name="description" content="سجل كامل لمواقع مجموعة مسار: كل موقع، حالته، وكل اللي اتنفذ عليه من أول يوم."><link rel="canonical" href="https://qalabi.github.io/updates-sites.html"><meta property="og:title" content="دليل مواقعي الكامل — كل حاجة اتعملت من أول يوم"><meta property="og:description" content="سجل كامل لمواقع مجموعة مسار: كل موقع، حالته، وكل اللي اتنفذ عليه من أول يوم."><meta property="og:url" content="https://qalabi.github.io/updates-sites.html"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="مسار"></head>
+<meta name="description" content="سجل كامل لمواقع مجموعة مسار: كل موقع، حالته، وكل اللي اتنفذ عليه من أول يوم."><link rel="canonical" href="https://qalabi.github.io/updates-sites.html"><meta property="og:title" content="دليل مواقعي الكامل — كل ما تم من أول يوم"><meta property="og:description" content="سجل كامل لمواقع مجموعة مسار: كل موقع، حالته، وكل اللي اتنفذ عليه من أول يوم."><meta property="og:url" content="https://qalabi.github.io/updates-sites.html"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="مسار"></head>
 <body>
 <div class="wrap">
-<h1>دليل مواقعي الكامل — كل حاجة اتعملت من أول يوم</h1>
-<p class="sub">آخر تحديث: 4 ديسمبر 2026 · كل صفحة ورابط في الدليل ده اتفتح فعليًا النهارده واتأكدنا من حالته · الروابط مكتوبة بالكامل عشان تتنسخ</p>
+<h1>دليل مواقعي الكامل — كل ما تم من أول يوم</h1>
+<p class="sub">آخر تحديث: 4 ديسمبر 2026 · كل صفحة ورابط في هذا الدليل فُتح فعليًا اليوم وتأكدنا من حالته · والروابط مكتوبة بالكامل لتُنسخ</p>
 
 <div class="card">
 <h3>التصميم العام — اقرأ ده الأول</h3>
-<p><b>كل المواقع دي صفحات ثابتة (static) على استضافة GitHub Pages المجانية — مفيش سيرفر ولا باك إند خالص.</b></p>
-<p>معناها عمليًا:</p>
+<p><b>كل هذه المواقع صفحات ثابتة (static) على استضافة GitHub Pages المجانية — لا سيرفر ولا باك إند إطلاقًا.</b></p>
+<p>ومعناها عمليًا:</p>
 <ul>
-<li>البيانات بتعيش في ملفات <code>JSON</code> أو <code>JS</code> جوه الريبو نفسه، مش في قاعدة بيانات.</li>
-<li>أغلب المواقع مفيش فيها تسجيل دخول. الاستثناء الوحيد: موقع الوظائف (حسابات عبر Supabase) ومنتدى الكتب (اقتباسات مشتركة عبر Firebase).</li>
+<li>البيانات تعيش في ملفات <code>JSON</code> أو <code>JS</code> داخل الريبو نفسه، لا في قاعدة بيانات.</li>
+<li>أغلب المواقع لا تسجيل دخول فيها. الاستثناء الوحيد: موقع الوظائف (حسابات عبر Supabase) ومنتدى الكتب (اقتباسات مشتركة عبر Firebase).</li>
 <li>أي تعديل = تغيّر الملفات وترفعها (push) على GitHub، والموقع بيتحدث خلال دقيقة أو اتنين لوحده.</li>
-<li>موقع الوظائف بس اللي عنده GitHub Actions workflow بيحدّث بياناته كل يوم تلقائي.</li>
-<li>GitHub Pages <b>بيمنع البيع واستقبال الفلوس</b> — عشان كده صفحات الدفع اتشالت والبيع الحقيقي محتاج استضافة تانية (زي Netlify).</li>
+<li>موقع الوظائف وحده هو الذي عنده GitHub Actions workflow يحدّث بياناته كل يوم تلقائيًا.</li>
+<li>GitHub Pages <b>بيمنع البيع واستقبال الفلوس</b> — لذلك أُزيلت صفحات الدفع، والبيع الحقيقي يحتاج استضافة أخرى (مثل Netlify).</li>
 </ul>
 </div>
 
 <div class="card">
-<h3>إزاي أي مبرمج يبدأ يشتغل</h3>
+<h3>كيف يبدأ أي مبرمج</h3>
 <ul>
 <li>يسحب الريبو: <code>git clone https://github.com/qalabi/&lt;اسم-الريبو&gt;.git</code></li>
 <li>يفتح <code>index.html</code> في المتصفح على طول — أغلب المواقع شغالة من غير أي تجهيز.</li>
 <li>يعدّل ويعمل <code>git push</code> — GitHub Pages بينشر خلال دقيقة أو اتنين.</li>
-<li>عشان يقدر يرفع بنفسه لازم صاحب الحساب (علم) يضيفه من: Settings ← Collaborators في الريبو.</li>
+<li>ولكي يرفع بنفسه، يجب أن يضيفه صاحب الحساب (علم) من: Settings ← Collaborators في الريبو.</li>
 </ul>
 </div>
 
 <h2>الملخص — 28 بند</h2>
-<p><span class="st live">لايف: 20</span> <span class="st notlive">مش منشور: 3</span> <span class="st dead">ميت/اتشال: 3</span> <span class="st aband">متروك: 2</span></p>
+<p><span class="st live">لايف: 20</span> <span class="st notlive">غير منشور: 3</span> <span class="st dead">ميت/اتشال: 3</span> <span class="st aband">متروك: 2</span></p>
 <table>
 <tr><th>#</th><th>البند</th><th>الحالة</th><th>ليه</th></tr>
 <tr><td>1</td><td>البوابة — مسار جروب</td><td><span class="st live">لايف</span></td><td>صفحة تجمع المواقع</td></tr>
 <tr><td>2</td><td>وظائف — jobs-site (9 صفحات)</td><td><span class="st live">لايف</span></td><td>أكبر موقع، تحديث يومي</td></tr>
 <tr><td>3</td><td>مدقّق — invoice-check (صفحتين)</td><td><span class="st live">لايف</span></td><td>—</td></tr>
-<tr><td>4</td><td>مسار — متجر القوالب (3 صفحات)</td><td><span class="st live">لايف</span></td><td>من غير دفع لسه</td></tr>
+<tr><td>4</td><td>مسار — متجر القوالب (3 صفحات)</td><td><span class="st live">لايف</span></td><td>بلا دفع حتى الآن</td></tr>
 <tr><td>5-10</td><td>6 قوالب جاهزة تحت <code>t/</code> (ميقات، رحلة، إطار، ميزان، خط، ليان)</td><td><span class="st live">لايف</span></td><td>ديموهات شغالة</td></tr>
 <tr><td>11</td><td>دليل العيادات — العالم (11+ صفحة)</td><td><span class="st live">لايف</span></td><td>—</td></tr>
 <tr><td>12</td><td>دليل العيادات — العرب (5 صفحات)</td><td><span class="st live">لايف</span></td><td>—</td></tr>
 <tr><td>13</td><td>منتدى الكتب (صفحتين)</td><td><span class="st live">لايف</span></td><td>—</td></tr>
 <tr><td>14</td><td>كابنترا</td><td><span class="st live">لايف</span></td><td>مخفي من جوجل عمدًا</td></tr>
-<tr><td>15</td><td>سكينة (صفحتين)</td><td><span class="st live">لايف</span></td><td>كتالوج بس، مفيش دفع</td></tr>
+<tr><td>15</td><td>سكينة (صفحتين)</td><td><span class="st live">لايف</span></td><td>كتالوج فقط، بلا دفع</td></tr>
 <tr><td>16</td><td>ترددات القنوات (220+ صفحة)</td><td><span class="st live">لايف</span></td><td>—</td></tr>
 <tr><td>17</td><td>المتجر — صفحة الهودي</td><td><span class="st live">لايف</span></td><td>صفحة منتج واحد</td></tr>
 <tr><td>18</td><td>تحديثات مواقعك</td><td><span class="st live">لايف</span></td><td>صفحة داخلية</td></tr>
-<tr><td>19</td><td>الريبو الخاص qalabi-projects</td><td><span class="st notlive">مش منشور</span></td><td>أرشيف خاص، مش موقع</td></tr>
+<tr><td>19</td><td>الريبو الخاص qalabi-projects</td><td><span class="st notlive">غير منشور</span></td><td>أرشيف خاص، لا موقع</td></tr>
 <tr><td>20</td><td>حاسبة شهادات الادخار</td><td><span class="st live">شغّال</span></td><td>انظر التفاصيل أدناه</td></tr>
 <tr><td>21</td><td>حاسبة المجموع والنسبة المئوية</td><td><span class="st live">شغّال</span></td><td>انظر التفاصيل أدناه</td></tr>
 <tr><td>22</td><td>دليل العيادات (التجريبي)</td><td><span class="st live">شغّال</span></td><td>انظر التفاصيل أدناه</td></tr>
 <tr><td>23</td><td>صفحات الدفع بتاعة سكينة (checkout / policy / thanks)</td><td><span class="st dead">اتشالت</span></td><td>GitHub Pages بيمنع البيع</td></tr>
 <tr><td>24</td><td>نسخة الإعلانات من ترددات القنوات</td><td><span class="st dead">اتشالت</span></td><td>إعلانات قمار/مواعدة ظهرت فاتشالت</td></tr>
 <tr><td>25</td><td>موقع الحرفيين المستقل</td><td><span class="st aband">متروك</span></td><td>اتبنى كمعاينة واتدمج في صفحة «الحرفيون» جوه الوظائف</td></tr>
-<tr><td>26</td><td>قوالب متاجر (قطع غيار/أدوات)</td><td><span class="st aband">متروك</span></td><td>معاينات، مش موجودة في أي ريبو دلوقتي</td></tr>
+<tr><td>26</td><td>قوالب متاجر (قطع غيار/أدوات)</td><td><span class="st aband">متروك</span></td><td>معاينات، غير موجودة في أي ريبو الآن</td></tr>
 <tr><td>27</td><td>منظومة الأمان خطوة بخطوة (4 صفحات)</td><td><span class="st live">لايف</span></td><td>تسع مراحل لحماية مؤسسة صغيرة + تقييم يطلّع تقرير</td></tr>
 <tr><td>28</td><td>سُور</td><td><span class="st live">لايف</span></td><td>نظام حماية واحد من أدوات حرة مفتوحة المصدر</td></tr>
 </table>
@@ -87,17 +87,17 @@ th{background:#eeece6}
 
 <h2>1) البوابة — مسار جروب <span class="st live">لايف</span></h2>
 <div class="card">
-<p>الاسم على الصفحة: «مسار — مجموعة مواقع | Masar Group». صفحة فيها كروت المواقع. ملحوظة: لسه مكتوب فيها «سبعة مواقع» والمواقع اللايف دلوقتي 12 — محتاجة تحديث.</p>
+<p>الاسم على الصفحة: «مسار — مجموعة مواقع | Masar Group». صفحة فيها كروت المواقع. ملحوظة: لا يزال مكتوبًا فيها «سبعة مواقع» والمواقع اللايف الآن 12 — تحتاج تحديثًا.</p>
 <span class="url">الموقع: https://qalabi.github.io/</span>
 <span class="url">الريبو: https://github.com/qalabi/qalabi.github.io</span>
 <h3>الملفات</h3>
 <ul>
 <li><code>index.html</code> — الصفحة الوحيدة. الكروت والروابط والنصوص كلها هنا.</li>
-<li><code>qg-footer.js</code> — فوتر «مجموعة مسار» اللي بيتحقن في باقي المواقع.</li>
+<li><code>qg-footer.js</code> — فوتر «مجموعة مسار» الذي يُحقن في باقي المواقع.</li>
 <li><code>robots.txt</code> و<code>sitemap.xml</code> — إرشادات جوجل.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>مفيش. الروابط مكتوبة يدوي في <code>index.html</code>.</p>
+<p>لا يوجد. الروابط مكتوبة يدويًا في <code>index.html</code>.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>إضافة موقع للبوابة ← <code>index.html</code></li>
@@ -111,14 +111,14 @@ th{background:#eeece6}
 <p>الاسم على الصفحة: «وظائف من كل العالم في مكان واحد». تجميعة وظائف عالمية (~5,300 إعلان من 14 مصدر)، التصفح يبدأ بعرض «كل العالم»، حسابات للباحثين عن شغل، أدوات مجانية، دليل حرفيين، وفلتر «يقبل متقدمين من خارج الدولة».</p>
 <span class="url">الموقع: https://qalabi.github.io/jobs-site/</span>
 <span class="url">الريبو: https://github.com/qalabi/jobs-site</span>
-<h3>الصفحات (كلها لايف — اتأكدنا منها واحدة واحدة يوم 4 ديسمبر)</h3>
+<h3>الصفحات (كلها لايف — تأكدنا منها واحدة واحدة يوم 4 ديسمبر)</h3>
 <ul>
 <li><code>index.html</code> — الرئيسية: الوظائف والفلاتر. <span class="url">https://qalabi.github.io/jobs-site/</span></li>
 <li><code>tools.html</code> — «أدوات مجانية، بلا حساب»: فحص ATS، ماسح كلمات الوظيفة، مولّد عنوان LinkedIn، أسئلة المقابلة، تنسيق السيرة حسب الدولة. <span class="url">https://qalabi.github.io/jobs-site/tools.html</span></li>
 <li><code>services.html</code> — «سيرتك أو موقعك، جاهز للتقديم»: صفحة الخدمات المدفوعة. <span class="url">https://qalabi.github.io/jobs-site/services.html</span></li>
 <li><code>promote.html</code> — «إعلانك في مقدمة القائمة»: صفحة الترويج لإعلان وظيفة. <span class="url">https://qalabi.github.io/jobs-site/promote.html</span></li>
 <li><code>post.html</code> — «انشر وظيفة». <span class="url">https://qalabi.github.io/jobs-site/post.html</span></li>
-<li><code>providers.html</code> — «الحرفيون — دليل الخدمات» (سباك، كهربائي...): أمثلة توضيحية لسه. <span class="url">https://qalabi.github.io/jobs-site/providers.html</span></li>
+<li><code>providers.html</code> — «الحرفيون — دليل الخدمات» (سباك، كهربائي...): أمثلة توضيحية حتى الآن. <span class="url">https://qalabi.github.io/jobs-site/providers.html</span></li>
 <li><code>provider.html</code> — «ملف خدمة»: صفحة الحرفي الواحد. <span class="url">https://qalabi.github.io/jobs-site/provider.html</span></li>
 <li><code>country.html</code> — «وظائف حسب الدولة» (بتتبنى من البيانات حسب <code>?c=</code>). <span class="url">https://qalabi.github.io/jobs-site/country.html</span></li>
 <li><code>specialty.html</code> — «وظائف حسب التخصص» (<code>?s=</code>). <span class="url">https://qalabi.github.io/jobs-site/specialty.html</span></li>
@@ -164,7 +164,7 @@ th{background:#eeece6}
 <li><code>brand/</code> — اللوجو والخطوط. <code>README.md</code> — شرح كامل.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>مفيش بيانات محفوظة خالص — كل فحص لحظي في متصفح الزائر. معايير عامة قابلة للتخصيص جوه <code>index.html</code>.</p>
+<p>لا بيانات محفوظة إطلاقًا — كل فحص لحظي في متصفح الزائر. ومعايير عامة قابلة للتخصيص داخل <code>index.html</code>.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>نسب أو معايير بلد ← جوه <code>index.html</code> · وضع تحليل جديد ← <code>index.html</code> · شجرة الحسابات ← <code>accounts/index.html</code></li>
@@ -189,17 +189,17 @@ th{background:#eeece6}
 <li><code>img/</code> — صور الكروت. <code>brand/</code> — اللوجو.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>مفيش ملف بيانات — القوالب والأسعار مكتوبة يدوي في <code>index.html</code>.</p>
+<p>لا ملف بيانات — القوالب والأسعار مكتوبة يدويًا في <code>index.html</code>.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>سعر أو وصف قالب ← <code>index.html</code> · قالب جديد ← فولدر جديد تحت <code>t/</code> + كارت في <code>index.html</code> · الباكدجات ← <code>build.html</code></li>
 </ul>
-<p class="small">محتاج من علم: حساب Gumroad باسمه القانوني عشان الدفع (لسه معملوش).</p>
+<p class="small">يحتاج من علم: حساب Gumroad باسمه القانوني للدفع (لم يُنشئه بعد).</p>
 </div>
 
 <h2>5-10) القوالب الستة الجاهزة (ديموهات لايف) <span class="st live">لايف</span></h2>
 <div class="card">
-<p>كل قالب عبارة عن فولدر تحت <code>t/</code> في ريبو <code>qalabi</code>، فيه <code>index.html</code> و<code>app.js</code> و<code>style.css</code> و<code>SPEC.md</code> (شرح القالب وطريقة تخصيصه). الديموهات دي شغالة واتفتحت كلها النهارده:</p>
+<p>كل قالب عبارة عن فولدر تحت <code>t/</code> في ريبو <code>qalabi</code>، فيه <code>index.html</code> و<code>app.js</code> و<code>style.css</code> و<code>SPEC.md</code> (شرح القالب وطريقة تخصيصه). هذه الديموهات تعمل وفُتحت كلها اليوم:</p>
 <table>
 <tr><th>#</th><th>القالب</th><th>إيه هو</th><th>رابط الديمو</th><th>الفولدر</th></tr>
 <tr><td>5</td><td>ميقات</td><td>برامج عمرة وحج</td><td><span class="url">https://qalabi.github.io/qalabi/t/umrah-hajj/</span></td><td><code>t/umrah-hajj/</code></td></tr>
@@ -210,7 +210,7 @@ th{background:#eeece6}
 <tr><td>10</td><td>ليان</td><td>ملف إعلامي لصانعة محتوى</td><td><span class="url">https://qalabi.github.io/qalabi/t/influencer-kit/</span></td><td><code>t/influencer-kit/</code></td></tr>
 </table>
 <h3>البيانات المتغيرة</h3>
-<p>كل قالب بياناته التجريبية (أسماء، أسعار، صور) جوه ملفاته هو — مفيش مصدر خارجي. تخصيص قالب لعميل = نسخ الفولدر وتعديل النصوص والصور جواه.</p>
+<p>كل قالب بياناته التجريبية (أسماء، أسعار، صور) جوه ملفاته هو — لا مصدر خارجي. وتخصيص قالب لعميل = نسخ الفولدر وتعديل النصوص والصور داخله.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>تخصيص قالب ← ملفات الفولدر بتاعه تحت <code>t/</code></li>
@@ -228,7 +228,7 @@ th{background:#eeece6}
 <ul>
 <li><code>index.html</code> — الرئيسية والخريطة. <span class="url">https://qalabi.github.io/clinic-directory-world/</span></li>
 <li><code>app.html</code> — «دليل العيادات حول العالم»: نسخة التطبيق. <span class="url">https://qalabi.github.io/clinic-directory-world/app.html</span></li>
-<li><code>c-eg.html</code> و<code>c-sa.html</code> و<code>c-ae.html</code> و<code>c-gb.html</code> و<code>c-de.html</code> و<code>c-ca.html</code> — صفحات HTML جاهزة لأكبر الدول (عشان جوجل). مثال: <span class="url">https://qalabi.github.io/clinic-directory-world/c-eg.html</span></li>
+<li><code>c-eg.html</code> و<code>c-sa.html</code> و<code>c-ae.html</code> و<code>c-gb.html</code> و<code>c-de.html</code> و<code>c-ca.html</code> — صفحات HTML جاهزة لأكبر الدول (لأجل جوجل). مثال: <span class="url">https://qalabi.github.io/clinic-directory-world/c-eg.html</span></li>
 <li><code>niches.html</code> — «تخصصات نادرة وأطباء عرب في أوروبا وكندا». <span class="url">https://qalabi.github.io/clinic-directory-world/niches.html</span></li>
 <li><code>requests.html</code> — «طلبات: مطالبة بالملف وتصحيح وتقييم وتسجيل عيادة». <span class="url">https://qalabi.github.io/clinic-directory-world/requests.html</span></li>
 <li><code>data-status.html</code> — «حالة البيانات والمنهجية». <span class="url">https://qalabi.github.io/clinic-directory-world/data-status.html</span></li>
@@ -240,7 +240,7 @@ th{background:#eeece6}
 <li><code>vendor/</code> — مكتبة Leaflet للخرايط. <code>static.css</code>/<code>style.css</code> — التنسيق.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>البيانات من Wikidata (رخصة CC0) اتولّدت مرة واحدة واترفعت. <b>مفيش workflow ولا تحديث تلقائي.</b> التحديث = توليد ملفات <code>data/</code> من جديد ورفعها. تقدر تعدّل ملف دولة بإيدك بس خلّيه JSON سليم وبنفس شكل الباقي.</p>
+<p>البيانات من Wikidata (رخصة CC0) اتولّدت مرة واحدة واترفعت. <b>لا workflow ولا تحديث تلقائي.</b> التحديث = توليد ملفات <code>data/</code> من جديد ورفعها. تقدر تعدّل ملف دولة بإيدك بس خلّيه JSON سليم وبنفس شكل الباقي.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>تصحيح عيادة ← ملف الدولة في <code>data/</code> · شكل بطاقة العيادة ← <code>app.js</code> · صفحة سيو لدولة ← ملف <code>c-&lt;cc&gt;.html</code> جديد</li>
@@ -260,7 +260,7 @@ th{background:#eeece6}
 <li><code>vendor/</code> — Leaflet. <code>console.css</code> — تنسيق الكونسول.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>زي العالمية بالظبط: ملفات JSON متولدة، مفيش تحديث تلقائي، التعديل اليدوي ممكن بشرط نفس الشكل.</p>
+<p>مثل العالمية بالضبط: ملفات JSON متولدة، لا تحديث تلقائي، والتعديل اليدوي ممكن بشرط الشكل نفسه.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>إضافة عيادات لدولة ← <code>data/&lt;cc&gt;.json</code> · شكل الخريطة أو الكروت ← <code>app.js</code> + <code>style.css</code></li>
@@ -284,10 +284,10 @@ th{background:#eeece6}
 <li><code>assets/fonts/</code> و<code>brand/</code> و<code>icons/</code> — الخطوط واللوجو.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>الاقتباسات المشتركة بتتحفظ في <b>Firebase Firestore</b> (مشروع <code>booksforumquotes</code>، خطة مجانية، المفتاح جوه <code>index.html</code> وده طبيعي لتطبيقات Firebase ويب). الاقتباسات الشخصية في متصفح الزائر (localStorage). مفيش workflow. لو Firebase وقف، المنتدى يرجع يشتغل محلي بس.</p>
+<p>الاقتباسات المشتركة بتتحفظ في <b>Firebase Firestore</b> (مشروع <code>booksforumquotes</code>، خطة مجانية، المفتاح جوه <code>index.html</code> وده طبيعي لتطبيقات Firebase ويب). الاقتباسات الشخصية في متصفح الزائر (localStorage). لا workflow. وإن توقف Firebase، يعود المنتدى للعمل محليًا فقط.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
-<li>مواضيع الأيام ← <code>index.html</code> · مصدر كتب للمكتبة ← <code>library.html</code> · قواعد أمان Firestore ← من كونسول Firebase مش الريبو</li>
+<li>مواضيع الأيام ← <code>index.html</code> · مصدر كتب للمكتبة ← <code>library.html</code> · قواعد أمان Firestore ← من كونسول Firebase لا الريبو</li>
 </ul>
 <p class="small">محتاج من علم: حساب Firebase على إيميله (موجود).</p>
 </div>
@@ -299,14 +299,14 @@ th{background:#eeece6}
 <span class="url">الريبو: https://github.com/qalabi/capontra-site</span>
 <h3>الملفات</h3>
 <ul>
-<li><code>index.html</code> — الـshell اللي بيحمّل كل حاجة (صفحة واحدة فيها كل الأقسام).</li>
+<li><code>index.html</code> — الـshell الذي يحمّل كل شيء (صفحة واحدة فيها كل الأقسام).</li>
 <li><code>app.js</code> — كل الصفحات والتوجيه: رئيسية، مشاريع، مؤسسات وبنوك، مستشارون، منتدى، محادثات، تسجيل، مشاكل، خطة، قايمة انتظار. وفيه إرسال قايمة الانتظار عبر Web3Forms.</li>
 <li><code>data.js</code> — بيانات الديمو كلها (محادثات ومشاريع وهمية).</li>
 <li><code>demo.mp4</code> + <code>poster.jpg</code> — فيديو الديمو وصورته.</li>
 <li><code>style.css</code> — التنسيق. <code>brand/</code> — اللوجو. <code>README.md</code> — الشرح.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>كل المعروض بيانات تجريبية في <code>data.js</code>. قايمة الانتظار بتتبعت كإيميل عبر Web3Forms (مفتاحها جوه <code>app.js</code>). مفيش قاعدة بيانات.</p>
+<p>كل المعروض بيانات تجريبية في <code>data.js</code>. قايمة الانتظار بتتبعت كإيميل عبر Web3Forms (مفتاحها جوه <code>app.js</code>). لا قاعدة بيانات.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>أرقام أو أسماء الديمو ← <code>data.js</code> · الفيديو ← <code>demo.mp4</code> + <code>poster.jpg</code> · صفحة جديدة ← <code>app.js</code> (routes) · إظهاره لجوجل ← <code>robots.txt</code></li>
@@ -316,7 +316,7 @@ th{background:#eeece6}
 
 <h2>15) سكينة — متجر منتجات إسلامية <span class="st live">لايف</span></h2>
 <div class="card">
-<p>الاسم على الصفحة: «سكينة — نموذج متجر عربي». كتالوج منتجات بمبدّل تصميم وسلة بتتبعت كرسالة واتساب. <b>مفيش دفع</b> — صفحات الدفع اتشالت (بند 23).</p>
+<p>الاسم على الصفحة: «سكينة — نموذج متجر عربي». كتالوج منتجات بمبدّل تصميم وسلة بتتبعت كرسالة واتساب. <b>لا دفع</b> — أُزيلت صفحات الدفع (بند 23).</p>
 <span class="url">الموقع: https://sakina-7ur.pages.dev/</span>
 <span class="url">الريبو: https://github.com/qalabi/sakina</span>
 <h3>الصفحات</h3>
@@ -327,10 +327,10 @@ th{background:#eeece6}
 <h3>باقي الملفات</h3>
 <ul>
 <li><code>js/data.js</code> — المنتجات والأسعار والمواصفات. <code>js/app.js</code> — الواجهة: الثيمات، السلة، رسالة الواتساب.</li>
-<li><code>css/site.css</code> + <code>css/console.css</code> — التنسيق. <code>images/</code> — رسومات SVG للمنتجات (مش صور موردين).</li>
+<li><code>css/site.css</code> + <code>css/console.css</code> — التنسيق. <code>images/</code> — رسومات SVG للمنتجات (لا صور موردين).</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>المنتجات كلها في <code>js/data.js</code> يدوي. الأسعار توضيحية. مفيش workflow ولا قاعدة بيانات.</p>
+<p>المنتجات كلها في <code>js/data.js</code> يدويًا. الأسعار توضيحية. لا workflow ولا قاعدة بيانات.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>منتج أو سعر ← <code>js/data.js</code> · رقم الواتساب ← <code>js/app.js</code> · صور حقيقية ← <code>images/</code> + <code>js/data.js</code></li>
@@ -353,12 +353,12 @@ th{background:#eeece6}
 <p class="small">كل الصفحات دي <b>متولدة</b> — ما تعدّلهاش بإيدك.</p>
 <h3>ملفات البناء</h3>
 <ul>
-<li><code>build.py</code> — السكربت اللي بيبني كل الصفحات من <code>data.json</code>. أي تغيير في الشكل هنا.</li>
+<li><code>build.py</code> — السكربت الذي يبني كل الصفحات من <code>data.json</code>. أي تغيير في الشكل هنا.</li>
 <li><code>data.json</code> — كل الترددات (~350KB) مصدرها KingOfSat.</li>
 <li><code>sitemap.xml</code> — فهرس جوجل (متولد).</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>التحديث يدوي بالكامل: (1) سكربت <code>scrape.js</code> يتشغل في كونسول المتصفح على صفحات kingofsat.net، (2) الناتج يتحط في <code>data.json</code>، (3) <code>python3 build.py</code>، (4) رفع. <b>لو عدّلت data.json من غير build.py الصفحات مش هتتغير.</b> مفيش workflow.</p>
+<p>التحديث يدوي بالكامل: (1) سكربت <code>scrape.js</code> يتشغل في كونسول المتصفح على صفحات kingofsat.net، (2) الناتج يتحط في <code>data.json</code>، (3) <code>python3 build.py</code>، (4) رفع. <b>إن عدّلت data.json من غير build.py فلن تتغير الصفحات.</b> لا workflow.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>تحديث الترددات ← <code>data.json</code> ثم <code>build.py</code> · شكل الصفحات ← القوالب جوه <code>build.py</code> · قمر جديد ← <code>build.py</code> (POS_META) + بياناته</li>
@@ -368,7 +368,7 @@ th{background:#eeece6}
 
 <h2>17) المتجر — صفحة الهودي <span class="st live">لايف</span></h2>
 <div class="card">
-<p>الاسم على الصفحة: «هودي أوفر سايز مطبوع — نَسيج». صفحة بيع لمنتج واحد (هودي بطبعة باروك). الصور موكابس ذكاء اصطناعي لسه، والصفحة بتقول كده بصراحة.</p>
+<p>الاسم على الصفحة: «هودي أوفر سايز مطبوع — نَسيج». صفحة بيع لمنتج واحد (هودي بطبعة باروك). الصور موكابس ذكاء اصطناعي حتى الآن، والصفحة تقول ذلك بصراحة.</p>
 <span class="url">الموقع: https://naseej.pages.dev/</span>
 <span class="url">الريبو: https://github.com/qalabi/store</span>
 <h3>الملفات</h3>
@@ -377,7 +377,7 @@ th{background:#eeece6}
 <li><code>images/</code> — صور المنتج (موكاب). <code>assets/fonts/</code> — الخطوط. <code>sw.js</code> + <code>manifest.webmanifest</code> — offline/تثبيت.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>مفيش ملف بيانات — السعر والمقاسات والوصف جوه <code>index.html</code> مباشرة.</p>
+<p>لا ملف بيانات — السعر والمقاسات والوصف داخل <code>index.html</code> مباشرة.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>سعر أو مقاسات ← <code>index.html</code> · صور حقيقية ← <code>images/</code> · زرار طلب واتساب ← <code>index.html</code></li>
@@ -387,7 +387,7 @@ th{background:#eeece6}
 
 <h2>18) تحديثات مواقعك <span class="st live">لايف</span></h2>
 <div class="card">
-<p>الاسم على الصفحة: «تحديثات مواقعك · اختار اللي ننفذه». صفحة داخلية بتراجع فيها التحديثات المقترحة لكل موقع وتقول «ننفذ / مش دلوقتي». مش موقع للجمهور بالمعنى المعروف بس لايف وشغال. الدليل اللي قدامك ده بينزل كصفحة <code>sites.html</code> في نفس الريبو.</p>
+<p>الاسم على الصفحة: «تحديثات مواقعك · اختر ما ننفذه». صفحة داخلية بتراجع فيها التحديثات المقترحة لكل موقع وتقول «ننفذ / ليس الآن». وليس موقعًا للجمهور بالمعنى المعروف، لكنه لايف ويعمل. والدليل الذي أمامك هذا بينزل كصفحة <code>sites.html</code> في نفس الريبو.</p>
 
 <span class="url">الريبو: https://github.com/qalabi/updates</span>
 <h3>الملفات</h3>
@@ -397,7 +397,7 @@ th{background:#eeece6}
 <li><code>sites.html</code> — الدليل ده.</li>
 </ul>
 <h3>البيانات المتغيرة</h3>
-<p>كلها في <code>data.js</code> يدوي. ملحوظة: القايمة لسه بتشاور على رابط قديم (<code>clinic-directory</code> الميت — بند 22) ومحتاجة تحديث.</p>
+<p>كلها في <code>data.js</code> يدويًا. ملحوظة: القائمة لا تزال تشير إلى رابط قديم (<code>clinic-directory</code> الميت — بند 22) ومحتاجة تحديث.</p>
 <h3>تعديلات شائعة</h3>
 <ul>
 <li>اقتراح تحديث ← <code>data.js</code> · تعليم تحديث كمنفّذ ← قايمة <code>done</code> في <code>data.js</code></li>
@@ -405,13 +405,13 @@ th{background:#eeece6}
 <p class="small">محتاج من علم: لاشيء.</p>
 </div>
 
-<h2>19) الريبو الخاص qalabi-projects <span class="st notlive">مش منشور</span></h2>
+<h2>19) الريبو الخاص qalabi-projects <span class="st notlive">غير منشور</span></h2>
 <div class="card">
-<p>ده مش موقع — ده الأرشيف الخاص: النسخة الأصلية من كل المشاريع، محتفظ بيها في ريبو private على نفس حساب جيت هوب. مفيش له رابط عام، وده مقصود.</p>
+<p>هذا ليس موقعًا — هذا الأرشيف الخاص: النسخة الأصلية من كل المشاريع، محتفظ بيها في ريبو private على نفس حساب جيت هوب. ولا رابط عام له، وهذا مقصود.</p>
 <span class="url">الريبو (خاص): https://github.com/qalabi/qalabi-projects</span>
 <h3>المجلدات (من README بتاع الريبو نفسه)</h3>
 <ul>
-<li><code>jobs-site/</code> — نسخة قديمة من موقع الوظائف: <code>standalone/</code> نسخة شغالة من غير مكتبات، <code>src/</code> كود React أصلي (مرجع بس، بيستخدم UI kit داخلي مش متاح للعامة)، <code>pipeline/</code> سكربتات توليد البيانات القديمة.</li>
+<li><code>jobs-site/</code> — نسخة قديمة من موقع الوظائف: <code>standalone/</code> نسخة شغالة من غير مكتبات، <code>src/</code> كود React أصلي (مرجع فقط، يستخدم UI kit داخليًا غير متاح للعامة)، <code>pipeline/</code> سكربتات توليد البيانات القديمة.</li>
 <li><code>capontra-site/</code> — نسخة قديمة من كابنترا.</li>
 <li><code>books-forum/</code> — <code>pwa/</code> نسخة التطبيق + <code>source/</code> كود React.</li>
 <li><code>store/</code> — <code>pwa/</code> نسخة التطبيق + <code>source/</code> كود React.</li>
@@ -434,28 +434,28 @@ th{background:#eeece6}
 <div class="card"><p>عرض تجريبي ببيانات افتراضية غير صالحة للحجز. للبحث عن منشآت حقيقية استخدم الدليل العالمي.</p><p><a href="/clinic-directory-world/">افتح الدليل العالمي</a></p></div>
 <h2>23) صفحات الدفع بتاعة سكينة <span class="st dead">اتشالت</span></h2>
 <div class="card">
-<p>سكينة كان فيها صفحات <code>checkout.html</code> (الدفع) و<code>policy.html</code> (السياسة) و<code>thanks.html</code> (الشكر بعد الدفع) وصور منتجات حقيقية. كلهم اتشالوا من الريبو لما اتأكدنا إن GitHub Pages بيمنع البيع على الاستضافة المجانية، والموقع اتحوّل لكتالوج بسلة واتساب (بند 15). الصور الحقيقية اتشالت واتبدلت برسومات SVG.</p>
-<span class="url">الريبو: https://github.com/qalabi/sakina (الصفحات مش موجودة في النسخة الحالية، لكنها في تاريخ الريبو git history)</span>
+<p>سكينة كان فيها صفحات <code>checkout.html</code> (الدفع) و<code>policy.html</code> (السياسة) و<code>thanks.html</code> (الشكر بعد الدفع) وصور منتجات حقيقية. أُزيلت كلها من الريبو عندما تأكدنا أن GitHub Pages يمنع البيع على الاستضافة المجانية، وتحوّل الموقع إلى كتالوج بسلة واتساب (بند 15). وأُزيلت الصور الحقيقية واستُبدلت برسومات SVG.</p>
+<span class="url">الريبو: https://github.com/qalabi/sakina (الصفحات غير موجودة في النسخة الحالية، لكنها في تاريخ الريبو git history)</span>
 <p class="small">لو الموقع اتنقل لاستضافة بتسمح بالبيع (Netlify)، الصفحات دي ممكن ترجع من تاريخ الريبو.</p>
 </div>
 
 <h2>24) نسخة الإعلانات من ترددات القنوات <span class="st dead">اتشالت</span></h2>
 <div class="card">
-<p>الموقع اتبنى أصلًا عشان إعلانات Adsterra، وكان فيه نسخة بالإعلانات محفوظة في <code>index_ads_backup.html</code>. الإعلانات طلعت قمار ومواعدة، فاتشالت كلها من الموقع والنسخة الاحتياطية اتمسحت من الريبو. اتبعت طلب للدعم يقفل التصنيفات دي، بس الإعلانات لسه مطفية لحد ما يتأكد.</p>
+<p>بُني الموقع أصلًا لأجل إعلانات Adsterra، وكان فيه نسخة بالإعلانات محفوظة في <code>index_ads_backup.html</code>. وظهر أن الإعلانات قمار ومواعدة، فأُزيلت كلها من الموقع ومُسحت النسخة الاحتياطية من الريبو. وأُرسل طلب للدعم لإغلاق هذه التصنيفات، لكن الإعلانات لا تزال مطفية حتى يتأكد.</p>
 <span class="url">الريبو: https://github.com/qalabi/channel-frequencies</span>
 <p class="small">محتاج من علم: قرار — نرجّع إعلانات نظيفة (AdSense مثلًا بعد ما الحساب يتعمل) ولا نسيبه من غير إعلانات؟</p>
 </div>
 
 <h2>25) موقع الحرفيين المستقل <span class="st aband">متروك</span></h2>
 <div class="card">
-<p>كان متخطط موقع مستقل بيوصّل الحرفيين (سباك، كهربائي...) بالعملاء. الفكرة اتدمجت في موقع الوظائف كقسم «الحرفيون — دليل الخدمات»: <code>providers.html</code> و<code>provider.html</code> (بند 2) — شغالين لايف بس بأمثلة توضيحية لسه، مش حرفيين حقيقيين. مفيش ريبو مستقل للموقع ده دلوقتي.</p>
+<p>كان متخطط موقع مستقل بيوصّل الحرفيين (سباك، كهربائي...) بالعملاء. الفكرة اتدمجت في موقع الوظائف كقسم «الحرفيون — دليل الخدمات»: <code>providers.html</code> و<code>provider.html</code> (بند 2) — يعملون لايف لكن بأمثلة توضيحية حتى الآن، لا حرفيين حقيقيين. ولا ريبو مستقل لهذا الموقع الآن.</p>
 <span class="url">الموجود حاليًا: https://qalabi.github.io/jobs-site/providers.html</span>
 <p class="small">محتاج من علم: قرار — نكمّله جوه الوظائف (نضيف حرفيين حقيقيين بنموذج تسجيل) ولا نفضله في موقع مستقل؟</p>
 </div>
 
 <h2>26) قوالب متاجر (قطع غيار / أدوات) <span class="st aband">متروك</span></h2>
 <div class="card">
-<p>اتعملت معاينات لقوالب متاجر (قطع غيار عربيات وأدوات) بس ما اترفعتش على أي ريبو ومش موجودة لايف. اللي اتنشر فعلًا هو قوالب <code>t/</code> الستة (بنود 5-10) ومولّد صفحات المتاجر <code>builder.html</code> (بند 4) اللي بيعمل نفس الفكرة لأي منتج.</p>
+<p>أُعدّت معاينات لقوالب متاجر (قطع غيار عربيات وأدوات) لكنها لم تُرفع على أي ريبو وغير موجودة لايف. والذي نُشر فعلًا هو قوالب <code>t/</code> الستة (بنود 5-10) ومولّد صفحات المتاجر <code>builder.html</code> (بند 4) الذي يعمل الفكرة نفسها لأي منتج.</p>
 <p class="small">محتاج من علم: قرار — نعملهم قوالب رسمية تحت <code>t/</code> ولا builder.html كافي؟</p>
 </div>
 
@@ -467,7 +467,7 @@ th{background:#eeece6}
 <h3>الملفات</h3>
 <ul>
 <li><code>index.html</code> — الرئيسية: «كيف تستخدمها» و«المراحل التسع». </li>
-<li><code>assess.html</code> — التقييم اللي بيطلّع التقرير. </li>
+<li><code>assess.html</code> — التقييم الذي يُخرج التقرير. </li>
 <li><code>countries.html</code> — صفحة الدول. </li>
 <li><code>tools.html</code> — الأدوات المجانية. </li>
 <li><code>system.js</code> و<code>assess.js</code> و<code>countries.js</code> و<code>app.js</code> و<code>data/</code> — المحتوى والمنطق، كله ملفات جوه الريبو.</li>
@@ -486,14 +486,14 @@ th{background:#eeece6}
 <li><b>اللغة:</b> كل المواقع عربي RTL ومعظمها عربي/إنجليزي بمبدّل لغة بيتحفظ في المتصفح.</li>
 <li><b>الهوية:</b> كل موقع له لوجو وألوان مختلفة عن الباقي — ده مطلوب عمدًا، ما توحّدش الشكل بينهم.</li>
 <li><b>قاعدة ذهبية:</b> الميزات القديمة ما تتمسحش — أي جديد يتضاف جنب القديم.</li>
-<li><b>النشر:</b> push على فرع main = نشر تلقائي خلال دقيقة أو اتنين. مفيش خطوة بناء إلا في ترددات القنوات (<code>build.py</code>).</li>
-<li><b>الأسرار:</b> الوحيدين اللي محتاجين secrets هما موقع الوظائف (في Settings ← Secrets في الريبو) وFirebase بتاع منتدى الكتب (مفتاحه علني بالطبيعة). ممنوع تحط أي مفتاح خاص في ملفات المواقع.</li>
+<li><b>النشر:</b> push على فرع main = نشر تلقائي خلال دقيقة أو اثنتين. ولا خطوة بناء إلا في ترددات القنوات (<code>build.py</code>).</li>
+<li><b>الأسرار:</b> والوحيدان اللذان يحتاجان secrets هما موقع الوظائف (في Settings ← Secrets في الريبو) وFirebase بتاع منتدى الكتب (مفتاحه علني بالطبيعة). ويُمنع وضع أي مفتاح خاص في ملفات المواقع.</li>
 <li><b>البيع:</b> GitHub Pages بيمنع البيع. أي متجر هيقبض فلوس محتاج استضافة تانية.</li>
-<li><b>الأرشيف:</b> الريبو الخاص <code>qalabi-projects</code> فيه النسخ الأصلية — أي حاجة مش لاقيها في الريبوهات العامة دور عليها هناك.</li>
+<li><b>الأرشيف:</b> الريبو الخاص <code>qalabi-projects</code> فيه النسخ الأصلية — وأي شيء لا تجده في الريبوهات العامة ابحث عنه هناك.</li>
 </ul>
 </div>
 
-<p class="sub" style="margin-top:30px">اتعمل في 4 ديسمبر 2026 · 28 بند · كل رابط لايف اتفتح واتأكدنا منه في نفس اليوم · البنود الميتة والمتروكة متوصوفة بحالتها الحقيقية.</p>
+<p class="sub" style="margin-top:30px">أُعدّ في 4 ديسمبر 2026 · 28 بندًا · كل رابط لايف فُتح وتأكدنا منه في اليوم نفسه · والبنود الميتة والمتروكة موصوفة بحالتها الحقيقية.</p>
 </div>
 </body>
 </html>
