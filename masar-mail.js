@@ -103,7 +103,8 @@
         '<p class="mm-note">' + esc(L.note) + '</p>' +
         '<p class="mm-msg" role="status" hidden></p>' +
       '</form>' +
-      '<p class="mm-line"><a href="' + PORTAL + '">' + esc(L.line) + '</a></p></div>';
+      (box.hasAttribute('data-hide-line') ? '' :
+        '<p class="mm-line"><a href="' + PORTAL + '">' + esc(L.line) + '</a></p>') + '</div>';
 
     var f = box.querySelector('.mm-form');
     var input = box.querySelector('.mm-in');
